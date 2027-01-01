@@ -1,0 +1,130 @@
+# game.txt of the language pt-BR, with the English above each text.
+# Written by Yongle 0.4.0 because pack.ini has "check = on".
+# To go on translating: edit a copy of this file and put it in place of the language's own.
+# Do not put the check folder itself in a language you give to others.
+
+# English: A later mission may start with this city. Your own saves are fine.\nLoad a save or autosave from before you won, and win this mission again.
+menu.city_not_kept 04b245d8 = Uma missão posterior pode começar com esta cidade. Seus próprios salvamentos estão seguros.\nCarregue um salvamento ou salvamento automático de antes de vencer e vença esta missão novamente.
+# English: A later mission may start with this city. Your earlier saves are fine,\nbut saving won't work until you restart the game.\nAfter that, load a save or autosave from before you won, and win this mission again.
+menu.city_not_kept_restart 090a15fb = Uma missão posterior pode começar com esta cidade. Seus salvamentos anteriores estão seguros,\nmas não será possível salvar até reiniciar o jogo.\nDepois, carregue um salvamento ou salvamento automático de antes de vencer e vença esta missão novamente.
+# English: Couldn't save this city for a later mission
+menu.city_not_kept_title 624b98d2 = Não foi possível guardar esta cidade para uma missão posterior
+# English: Multiplayer games are currently not supported with Yongle.
+menu.main_menu_multiplayer_text 6088d030 = No momento, Yongle não oferece suporte a partidas multijogador.
+# English: Multiplayer
+menu.main_menu_multiplayer_title 563370a7 = Multijogador
+# English: Can't start this mission
+menu.mission_cant f9b3bec8 = Não é possível iniciar esta missão
+# English: This mission starts with your city from an earlier mission, but its save is damaged.\nLoad a save or autosave from before you won that mission, and win it again.
+menu.mission_damaged_city d483daef = Esta missão começa com a cidade de uma missão anterior, mas o salvamento está danificado.\nCarregue um salvamento ou salvamento automático de antes de vencer aquela missão e vença-a novamente.
+# English: This mission starts with your city from an earlier mission, but its save is missing.\nLoad a save or autosave from before you won that mission, and win it again.
+menu.mission_missing_city cd3a0c7d = Esta missão começa com a cidade de uma missão anterior, mas o salvamento está faltando.\nCarregue um salvamento ou salvamento automático de antes de vencer aquela missão e vença-a novamente.
+# English: Can't replay this mission
+menu.replay_cant 7cfd0e84 = Não é possível repetir esta missão
+# English: This mission starts with your city from an earlier mission, but its save is missing.
+menu.replay_missing_city 4c55eea7 = Esta missão começa com a cidade de uma missão anterior, mas o salvamento está faltando.
+# English: English GOG Emperor.exe 1.0.1.0
+notice.untested_exe_target 452bcfcc = Emperor.exe em inglês da GOG 1.0.1.0
+# English: Empire map
+options.category.empire_map 570e70e4 = Mapa do império
+# English: Yongle options
+options.title 3b901448 = Opções do Yongle
+# English: Yongle
+product.name 268eae4c = Yongle
+# English: Sounds like birds and wind play in the city now and then. Each one fades in, moves around you and fades out. The Ambient sounds slider also sets their volume.
+setting.audio.nature_sounds.summary 98b63712 = Sons como pássaros e vento tocam ocasionalmente na cidade. Cada som aumenta gradualmente, se desloca ao seu redor e diminui até desaparecer. O controle de sons ambientes também ajusta o volume deles.
+# English: When enemies come, your soldiers march out to meet them on their own and return to their forts later. You can't change this during an attack. Turn it off before you remove Yongle, or it stays on.
+setting.game.auto_defend.summary 9a69d135 = Quando os inimigos chegam, seus soldados marcham sozinhos para enfrentá-los e depois retornam aos fortes. Não é possível alterar esta opção durante um ataque. Desative-a antes de remover Yongle, ou ela continuará ativada.
+# English: How hard the game is. A change takes effect at once. The mission's result counts the lowest difficulty you played it at: once you lower it, raising it again later does not change that.
+setting.game.difficulty.summary abf58125 = O nível de dificuldade do jogo. A alteração tem efeito imediato. O resultado da missão considera o menor nível de dificuldade em que você a jogou: se reduzi-lo, aumentá-lo depois não muda esse registro.
+# English: How often the game saves your city by itself, while the game's own Autosave option is on. The save at the start of a mission is not changed.
+setting.gameplay.autosave_interval.summary d3e35563 = Com que frequência o jogo salva sua cidade automaticamente enquanto a opção de salvamento automático do jogo está ativada. O salvamento feito no início da missão não é alterado.
+# English: Recall army group 6
+setting.keys.army_recall_6.name 9f599cae = Recuperar grupo do ex?rcito 6
+# English: Recall army group 7
+setting.keys.army_recall_7.name 6d09b5a0 = Recuperar grupo do ex?rcito 7
+# English: Recall army group 8
+setting.keys.army_recall_8.name 6027249a = Recuperar grupo do ex?rcito 8
+# English: Recall army group 9
+setting.keys.army_recall_9.name 6c250961 = Recuperar grupo do ex?rcito 9
+# English: Set army group 6
+setting.keys.army_set_6.name 479dab60 = Definir grupo do ex?rcito 6
+# English: Set army group 7
+setting.keys.army_set_7.name a020e26c = Definir grupo do ex?rcito 7
+# English: Set army group 8
+setting.keys.army_set_8.name 3ddca511 = Definir grupo do ex?rcito 8
+# English: Set army group 9
+setting.keys.army_set_9.name 96847907 = Definir grupo do ex?rcito 9
+# English: Help
+setting.keys.help.name b79cac92 = Ajuda
+# English: Overlay: acrobats
+setting.keys.overlay_acrobats.name 26bd0656 = Sobreposição: acrobatas
+# English: Overlay: actors
+setting.keys.overlay_actors.name 58facbf2 = Sobreposição: atores
+# English: Overlay: agriculture
+setting.keys.overlay_agriculture.name efc96db4 = Sobreposição: agricultura
+# English: Overlay: ancestral
+setting.keys.overlay_ancestral.name 3f77406c = Sobreposição: ancestral
+# English: Overlay: buddhism
+setting.keys.overlay_buddhism.name 845949bb = Sobreposição: budismo
+# English: Overlay: confucianism
+setting.keys.overlay_confucianism.name ef746556 = Sobreposição: confucionismo
+# English: Overlay: daoism
+setting.keys.overlay_daoism.name 7ba954ae = Sobreposição: taoismo
+# English: Overlay: desirability
+setting.keys.overlay_desirability.name 7229ffae = Sobreposição: atratividade
+# English: Overlay: entertainment
+setting.keys.overlay_entertainment.name 2df6841f = Sobreposição: entretenimento
+# English: Overlay: feng shui
+setting.keys.overlay_feng_shui.name 32326bc1 = Sobreposição: feng shui
+# English: Overlay: festivals
+setting.keys.overlay_festivals.name 905280e4 = Sobreposição: festivais
+# English: Overlay: medicine
+setting.keys.overlay_medicine.name 8b2dbcc2 = Sobreposição: medicina
+# English: Overlay: musicians
+setting.keys.overlay_musicians.name e8eca505 = Sobreposição: músicos
+# English: Overlay: tax income
+setting.keys.overlay_tax_income.name 6866badb = Sobreposição: renda de impostos
+# English: Overlay: walkers
+setting.keys.overlay_walkers.name 80d18d53 = Sobreposição: caminhantes
+# English: Overlay: water table
+setting.keys.overlay_water_table.name c1514f39 = Sobreposição: lençol freático
+# English: Whether the game plays its intro movie when it starts. If PlayIntroMovie=no is set in the game's Emperor.ini, the movie is skipped either way.
+setting.ui.intro_movie.summary d851b548 = Define se o vídeo de abertura é reproduzido ao iniciar o jogo. Se PlayIntroMovie=no estiver definido no Emperor.ini do jogo, o vídeo será ignorado de qualquer forma.
+# English: Green: you can build here. Yellow: you can build here, but the feng shui is poor. Red: you can't build here.
+setting.video.colorblind_mode.choice.off 220f1b97 = Verde: é possível construir aqui. Amarelo: é possível construir aqui, mas o feng shui é ruim. Vermelho: não é possível construir aqui.
+# English: Blue: you can build here. Orange with stripes: you can build here, but the feng shui is poor. Dark gray: you can't build here.
+setting.video.colorblind_mode.choice.on c8f6b15e = Azul: é possível construir aqui. Laranja com listras: é possível construir aqui, mas o feng shui é ruim. Cinza-escuro: não é possível construir aqui.
+# English: At its own size, centered, over the background below.
+setting.video.empire_map.choice.native 96983efc = No tamanho original, centralizado sobre o plano de fundo abaixo.
+# English: Native
+setting.video.empire_map.choice.native.short d509e493 = Original
+# English: Larger than its own size (see the scale below), in a fret border, over the background below.
+setting.video.empire_map.choice.scaled 760d405b = Maior que o tamanho original (consulte a escala abaixo), dentro de uma moldura decorativa sobre o plano de fundo abaixo.
+# English: Scaled
+setting.video.empire_map.choice.scaled.short 24e0a1c8 = Redimensionado
+# English: Empire map
+setting.video.empire_map.name 570e70e4 = Mapa do império
+# English: How the empire map is shown on a screen larger than the map.
+setting.video.empire_map.summary a850ab6d = Como o mapa do império é exibido em uma tela maior que o mapa.
+# English: Your city as it was when you opened the map, standing still, as if the map were a window over it.
+setting.video.empire_map_background.choice.city b30f02e4 = Sua cidade como estava quando você abriu o mapa, parada, como se o mapa fosse uma janela sobre ela.
+# English: City
+setting.video.empire_map_background.choice.city.short fc33f732 = Cidade
+# English: The same map, blurred and darkened.
+setting.video.empire_map_background.choice.map 5dcaf22d = O mesmo mapa, desfocado e escurecido.
+# English: Blurred map
+setting.video.empire_map_background.choice.map.short 24cabac7 = Mapa desfocado
+# English: Empire map: background
+setting.video.empire_map_background.name 6d1d0e7b = Mapa do império: plano de fundo
+# English: What is around the map.
+setting.video.empire_map_background.summary 8bc73286 = O que aparece ao redor do mapa.
+# English: Empire map: scale
+setting.video.empire_map_scale.name a3b201fb = Mapa do império: escala
+# English: How large the map is, in percent of its own size. Auto: as large as fits.
+setting.video.empire_map_scale.summary 50381c82 = Tamanho do mapa, em porcentagem do tamanho original. Automático: tão grande quanto couber.
+# English: In a fret border, with your city blurred around it. A picture of your own named menu_background.png or .bmp in Yongle's folder or the game folder is used instead of the city.
+setting.video.menu_screens.choice.city 7717e34f = Dentro de uma moldura decorativa, com sua cidade desfocada ao redor. Em vez da cidade, usa uma imagem menu_background.png ou .bmp com esse nome na pasta do Yongle ou do jogo.
+# English: What is around the main menu, the choice of emperor and campaign, briefings, high scores, victory and defeat.
+setting.video.menu_screens.summary 5c8e9d11 = O que aparece ao redor do menu principal, da escolha do imperador e da campanha, dos informes, das pontuações, da vitória e da derrota.
+# As the game wrote it: 64053718

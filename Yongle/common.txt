@@ -13,1221 +13,818 @@ banner.paused_one_key 84ba1a62 = Jogo Pausado ('{0}' para continuar)
 banner.paused_two_keys 97908c23 = Jogo pausado ('{0}' ou '{1}' para continuar)
 
 # English: The translation was checked by {0}.
-credits.checked 4c80d152 = 
-
+credits.checked 4c80d152 = Tradução revisada por {0}.
 # English: Bug reports and suggestions
-credits.helpers 031c6b15 = 
-
+credits.helpers 031c6b15 = Relatos de erros e sugestões
 # English: Translators and helpers
-credits.label 55ed8474 = 
-
+credits.label 55ed8474 = Tradutores e colaboradores
 # English: Some of the names have letters that the game can't show. They are in languages\\{0}\\pack.ini.
-credits.not_shown a5c6f41c = 
-
+credits.not_shown a5c6f41c = Alguns nomes contêm letras que o jogo não consegue exibir. Eles estão em languages\{0}\pack.ini.
 # English: Shows who translated the languages you have installed, and who else helped with {product}.
-credits.tip 697ea0a6 = 
-
+credits.tip 697ea0a6 = Mostra quem traduziu os idiomas instalados e quem mais ajudou com {product}.
 # English: Credits
-credits.title 2a6b24ad = 
-
+credits.title 2a6b24ad = Créditos
 # English: Auto
-dialog.display.auto 02862497 = 
-
+dialog.display.auto 02862497 = Automático
 # English: Resolution: {0} x {1}
-dialog.display.resolution d878c13b = 
-
+dialog.display.resolution d878c13b = Resolução: {0} x {1}
 # English: Scale: {0}%
-dialog.display.scale e99e6eae = 
-
+dialog.display.scale e99e6eae = Escala: {0}%
 # English: Scale: Auto ({0}%)
-dialog.display.scale_auto c0c4f1cc = 
-
+dialog.display.scale_auto c0c4f1cc = Escala: automática ({0}%)
 # English: Scale: off
-dialog.display.scale_off 6d6aef62 = 
-
+dialog.display.scale_off 6d6aef62 = Escala: desativada
 # English: Scaling: {0}
-dialog.display.scaling 7d5a438c = 
-
+dialog.display.scaling 7d5a438c = Redimensionamento: {0}
 # English: Keep
-dialog.keep 183f00f4 = 
-
+dialog.keep 183f00f4 = Manter
 # English: The previous setting comes back in {0} s.
-dialog.keep_countdown da88ae97 = 
-
+dialog.keep_countdown da88ae97 = A configuração anterior será restaurada em {0} s.
 # English: Keep this setting?
-dialog.keep_title 9368cb1f = 
-
+dialog.keep_title 9368cb1f = Manter esta configuração?
 # English: Do you wish to leave the current game?
-dialog.leave_game 710b6ba1 = 
-
+dialog.leave_game 710b6ba1 = Deseja sair do jogo atual?
 # English: OK
-dialog.ok 565339bc = 
-
+dialog.ok 565339bc = OK
 # English: Revert
-dialog.revert 0026c505 = 
-
+dialog.revert 0026c505 = Reverter
 # English: Action
-hotkeys.column_action 64cff131 = 
-
+hotkeys.column_action 64cff131 = Ação
 # English: Alternative
-hotkeys.column_alternative b59b72be = 
-
+hotkeys.column_alternative b59b72be = Alternativa
 # English: Hotkey
-hotkeys.column_key 6a6485af = 
-
+hotkeys.column_key 6a6485af = Tecla
 # English: The game also reacts to this key itself.
-hotkeys.game_key_reacts 352dd530 = 
-
+hotkeys.game_key_reacts 352dd530 = O próprio jogo também reage a esta tecla.
 # English: The game also uses this key; it no longer reaches the game.
-hotkeys.game_key_uses c854aa95 = 
-
+hotkeys.game_key_uses c854aa95 = O jogo também usa esta tecla; ela não será enviada ao jogo.
 # English: Backspace: no key.
-hotkeys.key_clear_hint 1e1d511e = 
-
+hotkeys.key_clear_hint 1e1d511e = Backspace: nenhuma tecla.
 # English: {0} is taken by "{1}".
-hotkeys.key_in_use f9204a84 = 
-
+hotkeys.key_in_use f9204a84 = {0} está atribuída a "{1}".
 # English: Not changed.
-hotkeys.key_not_changed 2b8df7c6 = 
-
+hotkeys.key_not_changed 2b8df7c6 = Não alterada.
 # English: That key cannot be used here; try another one.
-hotkeys.key_not_usable a6c05ce5 = 
-
+hotkeys.key_not_usable a6c05ce5 = Esta tecla não pode ser usada aqui; tente outra.
 # English: The game keeps this key for itself; choose another one.
-hotkeys.key_reserved 73a34db1 = 
-
+hotkeys.key_reserved 73a34db1 = O jogo reservou esta tecla; escolha outra.
 # English: Click to change; right-click to remove.
-hotkeys.key_tip 23d7596f = 
-
+hotkeys.key_tip 23d7596f = Clique para alterar; clique com o botão direito para remover.
 # English: {0} overlay
-hotkeys.overlay_name f15a7db5 = 
-
+hotkeys.overlay_name f15a7db5 = Sobreposição: {0}
 # English: See\s
-hotkeys.overlay_see c231f543 = 
-
+hotkeys.overlay_see c231f543 = Ver\s
 # English: Press a key
-hotkeys.press_key f7e2c982 = 
-
+hotkeys.press_key f7e2c982 = Pressione uma tecla
 # English: Army groups
-hotkeys.section.army 526fd49a = 
-
+hotkeys.section.army 526fd49a = Grupos do exército
 # English: Arrow keys
-hotkeys.section.arrows 42072599 = 
-
+hotkeys.section.arrows 42072599 = Teclas de seta
 # English: Bookmarks
-hotkeys.section.bookmarks 96316f0f = 
-
+hotkeys.section.bookmarks 96316f0f = Marcadores
 # English: Building menus
-hotkeys.section.build 8fe1f4bb = 
-
+hotkeys.section.build 8fe1f4bb = Menus de construções
 # English: City hotkeys
-hotkeys.section.city 1ada3d13 = 
-
+hotkeys.section.city 1ada3d13 = Atalhos da cidade
 # English: Global hotkeys
-hotkeys.section.global 66a96da6 = 
-
+hotkeys.section.global 66a96da6 = Atalhos gerais
 # English: Overlays
-hotkeys.section.overlays 975c5697 = 
-
+hotkeys.section.overlays 975c5697 = Sobreposições
 # English: Hotkeys
-hotkeys.title c15f1530 = 
-
+hotkeys.title c15f1530 = Atalhos
 # English: The translation is by {0}.
-language.by f64eacce = 
-
+language.by f64eacce = Tradução de {0}.
 # English: Made for {product} {0}.
-language.made_for 15e35502 = 
-
+language.made_for 15e35502 = Feito para {product} {0}.
 # English: Some of the game's texts stay in English. {product}'s log says why.
-language.some_english 03b1fa16 = 
-
+language.some_english 03b1fa16 = Alguns textos do jogo continuam em inglês. O registro de {product} explica o motivo.
 # English: The game can't read the file "{0}.pak". It may be damaged.
-menu.adventure_damaged c5c9225a = 
-
+menu.adventure_damaged c5c9225a = O jogo não consegue ler o arquivo "{0}.pak". Ele pode estar danificado.
 # English: Audio
-menu.audio bc1b8890 = 
-
+menu.audio bc1b8890 = Áudio
 # English: Auto Defend - OFF
-menu.auto_defend_off 8fe65661 = 
-
+menu.auto_defend_off 8fe65661 = Defesa automática: DESATIVADA
 # English: Auto Defend - ON
-menu.auto_defend_on 1e1a1764 = 
-
+menu.auto_defend_on 1e1a1764 = Defesa automática: ATIVADA
 # English: Save city screenshot
-menu.city_screenshot b46091ec = 
-
+menu.city_screenshot b46091ec = Salvar captura da cidade
 # English: Difficulty
-menu.difficulty be44133e = 
-
+menu.difficulty be44133e = Dificuldade
 # English: Exit to main menu
-menu.exit_to_main_menu 83b2c118 = 
-
+menu.exit_to_main_menu 83b2c118 = Sair para o menu principal
 # English: Can't export: this save is damaged.
-menu.export_damaged d91ac27d = 
-
+menu.export_damaged d91ac27d = Não foi possível exportar: o arquivo salvo está danificado.
 # English: The file could not be exported.
-menu.export_failed bd92ccd2 = 
-
+menu.export_failed bd92ccd2 = Não foi possível exportar o arquivo.
 # English: Can't export: its home city is not in this save.
-menu.export_home_missing da8c9661 = 
-
+menu.export_home_missing da8c9661 = Não foi possível exportar: a cidade natal não está neste arquivo salvo.
 # English: Can't export: its home city is too large for the original game's save.
-menu.export_home_too_large 0cf7e408 = 
-
+menu.export_home_too_large 0cf7e408 = Não foi possível exportar: a cidade natal é grande demais para o arquivo salvo do jogo original.
 # English: Can't export: its home city once went past the original game's limits.
-menu.export_home_went_past 08baba4f = 
-
+menu.export_home_went_past 08baba4f = Não foi possível exportar: a cidade natal já ultrapassou os limites do jogo original.
 # English: Not exported: the old .sav can't be replaced.
-menu.export_not_recycled 7903793e = 
-
+menu.export_not_recycled 7903793e = Não exportado: não foi possível substituir o arquivo .sav antigo.
 # English: Can't export: this city once went past the original game's limits.
-menu.export_went_past fefdb1ee = 
-
+menu.export_went_past fefdb1ee = Não foi possível exportar: esta cidade já ultrapassou os limites do jogo original.
 # English: Exported for the original game as a .sav file.
-menu.exported 26cbe19d = 
-
+menu.exported 26cbe19d = Exportado para o jogo original como arquivo .sav.
 # English: Exported. The old .sav is in the Recycle Bin.
-menu.exported_recycled 974a0803 = 
-
+menu.exported_recycled 974a0803 = Exportado. O arquivo .sav antigo está na Lixeira.
 # English: General Settings
-menu.general de322f87 = 
-
+menu.general de322f87 = Configurações gerais
 # English: Hotkeys
-menu.hotkeys c15f1530 = 
-
+menu.hotkeys c15f1530 = Atalhos
 # English: Options
-menu.main_menu_options d0db8b5e = 
-
+menu.main_menu_options d0db8b5e = Opções
 # English: Save minimap screenshot
-menu.minimap_screenshot d3fe1d1d = 
-
+menu.minimap_screenshot d3fe1d1d = Salvar captura do minimapa
 # English: Continue
-menu.pause_continue 31fbef16 = 
-
+menu.pause_continue 31fbef16 = Continuar
 # English: Options
-menu.pause_options d0db8b5e = 
-
+menu.pause_options d0db8b5e = Opções
 # English: Pause
-menu.pause_title 858e4ba7 = 
-
+menu.pause_title 858e4ba7 = Pausa
 # English: Replay map
-menu.replay_map 5b80281f = 
-
+menu.replay_map 5b80281f = Repetir mapa
 # English: The file "{0}" is missing from the {1} folder.
-menu.replay_missing_file bbbc1900 = 
-
+menu.replay_missing_file bbbc1900 = O arquivo "{0}" está faltando na pasta {1}.
 # English: Video
-menu.video d534be82 = 
-
+menu.video d534be82 = Vídeo
 # English: Auto defend can't be changed during an attack.
-notice.auto_defend_locked 30284e80 = 
-
+notice.auto_defend_locked 30284e80 = A defesa automática não pode ser alterada durante um ataque.
 # English: City screenshot saved in the shots folder.
-notice.city_picture_saved 0ec079f5 = 
-
+notice.city_picture_saved 0ec079f5 = Captura da cidade salva na pasta shots.
 # English: Game not saved: this city is too large for the game's save file.
-notice.city_too_large_to_save 340cd861 = 
-
+notice.city_too_large_to_save 340cd861 = Jogo não salvo: esta cidade é grande demais para o arquivo de salvamento.
 # English: Game not saved. The old file is kept.
-notice.game_not_saved af1a86a3 = 
-
+notice.game_not_saved af1a86a3 = Jogo não salvo. O arquivo antigo foi mantido.
 # English: The text is back in English.
-notice.language_back 4a0ecb06 = 
-
+notice.language_back 4a0ecb06 = O texto voltou para o inglês.
 # English: The language could not be changed.
-notice.language_not_changed 58f5e07a = 
-
+notice.language_not_changed 58f5e07a = Não foi possível alterar o idioma.
 # English: This language can't be used. Nothing was changed.
-notice.language_not_used 84e69ed6 = 
-
+notice.language_not_used 84e69ed6 = Este idioma não pode ser usado. Nada foi alterado.
 # English: Please save your city and restart the game.
-notice.language_restart bf80c61e = 
-
+notice.language_restart bf80c61e = Salve sua cidade e reinicie o jogo.
 # English: Minimap screenshot saved in the shots folder.
-notice.minimap_picture_saved bfd8bb7a = 
-
+notice.minimap_picture_saved bfd8bb7a = Captura do minimapa salva na pasta shots.
 # English: The home city in this save is incomplete.
-notice.parent_incomplete 8868f723 = 
-
+notice.parent_incomplete 8868f723 = A cidade natal neste arquivo salvo está incompleta.
 # English: Load a save from before the colony.
-notice.parent_load_earlier 97db9987 = 
-
+notice.parent_load_earlier 97db9987 = Carregue um jogo salvo de antes da colônia.
 # English: Your home city can't be read. Load an earlier save.
-notice.parent_not_read c95f138b = 
-
+notice.parent_not_read c95f138b = Não foi possível ler sua cidade natal. Carregue um salvamento anterior.
 # English: Home city not saved. Save it under a new name.
-notice.parent_not_saved a03ced1f = 
-
+notice.parent_not_saved a03ced1f = Cidade natal não salva. Salve-a com outro nome.
 # English: Please don't go on to the next episode.
-notice.parent_stay_here 09e5aee9 = 
-
+notice.parent_stay_here 09e5aee9 = Não avance para o próximo episódio.
 # English: Still saving the last screenshot.
-notice.picture_busy c7dafcdc = 
-
+notice.picture_busy c7dafcdc = Ainda salvando a captura anterior.
 # English: Close the debug panel first.
-notice.picture_close_panel 22325874 = 
-
+notice.picture_close_panel 22325874 = Feche primeiro o painel de depuração.
 # English: No memory for the screenshot; not saved.
-notice.picture_no_memory 29088fab = 
-
+notice.picture_no_memory 29088fab = Sem memória para a captura; ela não foi salva.
 # English: Screenshot could not be saved; see the log.
-notice.picture_not_saved 1d441fca = 
-
+notice.picture_not_saved 1d441fca = Não foi possível salvar a captura; consulte o registro.
 # English: Screenshots work only in the city view.
-notice.picture_only_city 45c9ff03 = 
-
+notice.picture_only_city 45c9ff03 = As capturas só funcionam na tela da cidade.
 # English: The screenshots are not available now.
-notice.picture_unavailable 656f2446 = 
-
+notice.picture_unavailable 656f2446 = As capturas não estão disponíveis agora.
 # English: Can't open: this save is damaged.
-notice.save_damaged 0fc399f0 = 
-
+notice.save_damaged 0fc399f0 = Não foi possível abrir: o arquivo salvo está danificado.
 # English: Can't open now: the disk may be full.
-notice.save_disk_full 6a979cd6 = 
-
+notice.save_disk_full 6a979cd6 = Não foi possível abrir agora: o disco pode estar cheio.
 # English: Can't open: this save is from a newer version.
-notice.save_from_newer_version 8b3986ac = 
-
+notice.save_from_newer_version 8b3986ac = Não foi possível abrir: este salvamento é de uma versão mais recente.
 # English: Can't open: another program may be using it.
-notice.save_in_use 94e3fd71 = 
-
+notice.save_in_use 94e3fd71 = Não foi possível abrir: outro programa pode estar usando o arquivo.
 # English: Can't open now: this city is too large.
-notice.save_needs_larger_limits 3b039604 = 
-
+notice.save_needs_larger_limits 3b039604 = Não foi possível abrir agora: esta cidade é grande demais.
 # English: Can't open now: please restart the game.
-notice.save_restart d5b619a8 = 
-
+notice.save_restart d5b619a8 = Não foi possível abrir agora: reinicie o jogo.
 # English: {0} could not be opened. The game is using its default settings, and changes are not saved. Restart the game to try again.
-notice.settings_not_read d594a909 = 
-
+notice.settings_not_read d594a909 = Não foi possível abrir {0}. O jogo está usando as configurações padrão, e as alterações não serão salvas. Reinicie o jogo para tentar novamente.
 # English: Your changes could not be saved to {0}. They stay active until you close the game.
-notice.settings_not_saved e40c1ac3 = 
-
+notice.settings_not_saved e40c1ac3 = Não foi possível salvar suas alterações em {0}. Elas continuarão ativas até você fechar o jogo.
 # English: Untested {0}: {1} was made for the {2}. With a patched exe, some features may not work.
-notice.untested_exe 972251a3 = 
-
+notice.untested_exe 972251a3 = Versão {0} não testada: {1} foi feito para {2}. Alguns recursos podem não funcionar com um executável modificado.
 # English: Zoom: {0}%
-notice.zoom b70cd351 = 
-
+notice.zoom b70cd351 = Zoom: {0}%
 # English: Auto
-options.auto 02862497 = 
-
+options.auto 02862497 = Automático
 # English: Apply
-options.button.apply 31e392d1 = 
-
+options.button.apply 31e392d1 = Aplicar
 # English: Cancel
-options.button.cancel 19766ed6 = 
-
+options.button.cancel 19766ed6 = Cancelar
 # English: Hotkeys
-options.button.hotkeys c15f1530 = 
-
+options.button.hotkeys c15f1530 = Atalhos
 # English: OK
-options.button.ok 565339bc = 
-
+options.button.ok 565339bc = OK
 # English: Restore defaults
-options.button.restore_defaults 602f8e63 = 
-
+options.button.restore_defaults 602f8e63 = Restaurar padrões
 # English: Autosave
-options.category.autosave 97d14ff6 = 
-
+options.category.autosave 97d14ff6 = Salvamento automático
 # English: City
-options.category.city fc33f732 = 
-
+options.category.city fc33f732 = Cidade
 # English: Difficulty
-options.category.difficulty be44133e = 
-
+options.category.difficulty be44133e = Dificuldade
 # English: Display
-options.category.display 34e108c0 = 
-
+options.category.display 34e108c0 = Tela
 # English: General
-options.category.general c910d474 = 
-
+options.category.general c910d474 = Geral
 # English: Interface
-options.category.interface c26b3ed4 = 
-
+options.category.interface c26b3ed4 = Interface
 # English: Menus and loading
-options.category.menus_and_loading 0cf0ec37 = 
-
+options.category.menus_and_loading 0cf0ec37 = Menus e carregamento
 # English: Messages
-options.category.messages 04d7b483 = 
-
+options.category.messages 04d7b483 = Mensagens
 # English: Speed
-options.category.speed c372fee9 = 
-
+options.category.speed c372fee9 = Velocidade
 # English: City background
-options.header.city_background 0332c6eb = 
-
+options.header.city_background 0332c6eb = Plano de fundo da cidade
 # English: More
-options.header.more d47d7cb0 = 
-
+options.header.more d47d7cb0 = Mais
 # English: Scrolling
-options.header.scrolling 9b976293 = 
-
+options.header.scrolling 9b976293 = Rolagem
 # English: Audio
-options.page.audio bc1b8890 = 
-
+options.page.audio bc1b8890 = Áudio
 # English: General
 options.page.general - = Algemeen
 
 # English: Video
-options.page.video d534be82 = 
-
+options.page.video d534be82 = Vídeo
 # English: Takes effect after the game is restarted.
-options.restart_tip ada69c62 = 
-
+options.restart_tip ada69c62 = A alteração terá efeito após reiniciar o jogo.
 # English: Check for updates
-options.updates_button f26f3275 = 
-
+options.updates_button f26f3275 = Verificar atualizações
 # English: Your browser could not be opened. The page is:\n{0}
-options.updates_failed 66a970c4 = 
-
+options.updates_failed 66a970c4 = Não foi possível abrir o navegador. A página é:
+{0}
 # English: Opens the page of the latest version in your browser, so you can compare it with your version. {product} itself does not use the internet.
-options.updates_tip 923d8dc6 = 
-
+options.updates_tip 923d8dc6 = Abre no navegador a página da versão mais recente para compará-la com a sua. O {product} não usa a internet.
 # English: About
-options.updates_title 4efca0d1 = 
-
+options.updates_title 4efca0d1 = Sobre
 # English: {product} also uses this key to change the resolution; that no longer works with it.
-panel.key_note_resolution ca3c4057 = 
-
+panel.key_note_resolution ca3c4057 = O {product} também usa esta tecla para alterar a resolução; essa função deixará de funcionar.
 # English: {product} also uses this key to switch between window and full screen; that no longer works with it.
-panel.key_note_window 015f5ddc = 
-
+panel.key_note_window 015f5ddc = O {product} também usa esta tecla para alternar entre janela e tela cheia; essa função deixará de funcionar.
 # English: \sAM
-save.am 02f0185c = 
-
+save.am 02f0185c = \sAM
 # English: Cancel
-save.cancel 19766ed6 = 
-
+save.cancel 19766ed6 = Cancelar
 # English: {0} {1} {2}
-save.date_after 9fe2e755 = 
-
+save.date_after 9fe2e755 = {0} {1} {2}
 # English: {0} {1} {2}
-save.date_before 9fe2e755 = 
-
+save.date_before 9fe2e755 = {0} {1} {2}
 # English: Delete
-save.delete e2d0a549 = 
-
+save.delete e2d0a549 = Excluir
 # English: Export for the original game
-save.export bbadd918 = 
-
+save.export bbadd918 = Exportar para o jogo original
 # English: Filter
-save.filter 638e249f = 
-
+save.filter 638e249f = Filtrar
 # English: Funds:
-save.funds 0eccc811 = 
-
+save.funds 0eccc811 = Fundos:
 # English: Load
-save.load 8a6bdb6b = 
-
+save.load 8a6bdb6b = Carregar
 # English: {0}, episode {1}
-save.mission 5d18003e = 
-
+save.mission 5d18003e = {0}, episódio {1}
 # English: New file
-save.new_file 44dedd0f = 
-
+save.new_file 44dedd0f = Novo arquivo
 # English: No preview for this file.
-save.no_preview 84f6ea6a = 
-
+save.no_preview 84f6ea6a = Não há prévia deste arquivo.
 # English: Not deleted: it can't go to the Recycle Bin.
-save.no_recycle_bin 9a1f34d0 = 
-
+save.no_recycle_bin 9a1f34d0 = Não excluído: não foi possível movê-lo para a Lixeira.
 # English: The file could not be deleted.
-save.not_deleted e6bbdd3f = 
-
+save.not_deleted e6bbdd3f = Não foi possível excluir o arquivo.
 # English: The game can't open this file name.
-save.not_openable 62db658f = 
-
+save.not_openable 62db658f = O jogo não consegue abrir este nome de arquivo.
 # English: \sPM
-save.pm cb6f53da = 
-
+save.pm cb6f53da = \sPM
 # English: Population:
-save.population ec478467 = 
-
+save.population ec478467 = População:
 # English: Reading...
-save.reading 768f1f99 = 
-
+save.reading 768f1f99 = Lendo...
 # English: Save
-save.save 1509f561 = 
-
+save.save 1509f561 = Salvar
 # English: Saved {0}
-save.saved 4f0424e4 = 
-
+save.saved 4f0424e4 = Salvo {0}
 # English: Sort: by name
-save.sort_name 94482b90 = 
-
+save.sort_name 94482b90 = Ordenar: por nome
 # English: Sort: newest first
-save.sort_newest 0bc04d5b = 
-
+save.sort_newest 0bc04d5b = Ordenar: mais recentes primeiro
 # English: ,
-save.thousands d03502c4 = 
-
+save.thousands d03502c4 = ,
 # English: About one every 4 seconds.
-setting.audio.ambient_sounds.choice.0.25 bf16d63c = 
-
+setting.audio.ambient_sounds.choice.0.25 bf16d63c = Cerca de um a cada 4 segundos.
 # English: About one every 2 seconds: what the game gave on the computers of its time.
-setting.audio.ambient_sounds.choice.0.5 9feb77d2 = 
-
+setting.audio.ambient_sounds.choice.0.5 9feb77d2 = Cerca de um a cada 2 segundos: como o jogo funcionava nos computadores da época.
 # English: About three every 4 seconds.
-setting.audio.ambient_sounds.choice.0.75 0a10cf9a = 
-
+setting.audio.ambient_sounds.choice.0.75 0a10cf9a = Cerca de três a cada 4 segundos.
 # English: About one every second.
-setting.audio.ambient_sounds.choice.1.0 159bb1ad = 
-
+setting.audio.ambient_sounds.choice.1.0 159bb1ad = Cerca de um por segundo.
 # English: As the original game does it: how often depends on the resolution and the computer (about one a second at 1024 x 768 on a fast computer, far fewer at a high resolution).
-setting.audio.ambient_sounds.choice.original 6ac922ba = 
-
+setting.audio.ambient_sounds.choice.original 6ac922ba = Como no jogo original: a frequência depende da resolução e do computador (cerca de um por segundo a 1024 x 768 em um computador rápido, bem menos em resoluções altas).
 # English: Original
-setting.audio.ambient_sounds.choice.original.short 88d759ea = 
-
+setting.audio.ambient_sounds.choice.original.short 88d759ea = Original
 # English: Ambient sounds: how often
-setting.audio.ambient_sounds.label ad81aab9 = 
-
+setting.audio.ambient_sounds.label ad81aab9 = Sons ambientes: frequência
 # English: How often the city plays a random ambient sound of its buildings and land.
-setting.audio.ambient_sounds.summary 50aa7987 = 
-
+setting.audio.ambient_sounds.summary 50aa7987 = Com que frequência a cidade reproduz um som ambiente aleatório de suas construções e terrenos.
 # English: As the game itself does it: it stops them all, and another song starts when you come back.
-setting.audio.background_sound.choice.original 51bb16cc = 
-
+setting.audio.background_sound.choice.original 51bb16cc = Como no próprio jogo: todos os sons param e outra música começa quando você volta.
 # English: Stop
-setting.audio.background_sound.choice.original.short cae7d57b = 
-
+setting.audio.background_sound.choice.original.short cae7d57b = Parar
 # English: The music and the sounds wait, and go on where they were when you come back.
-setting.audio.background_sound.choice.pause bdc97219 = 
-
+setting.audio.background_sound.choice.pause bdc97219 = A música e os sons ficam pausados e continuam de onde pararam quando você volta.
 # English: Pause
-setting.audio.background_sound.choice.pause.short 858e4ba7 = 
-
+setting.audio.background_sound.choice.pause.short 858e4ba7 = Pausar
 # English: When switched away
-setting.audio.background_sound.name 24e8ac22 = 
-
+setting.audio.background_sound.name 24e8ac22 = Ao alternar de programa
 # English: What happens to the music and the sounds when you switch to another program.
-setting.audio.background_sound.summary 640238f5 = 
-
+setting.audio.background_sound.summary 640238f5 = O que acontece com a música e os sons quando você muda para outro programa.
 # English: Master volume
-setting.audio.master_volume.name b041a7d4 = 
-
+setting.audio.master_volume.name b041a7d4 = Volume geral
 # English: The volume of all the music and sounds together. The four volumes below are set within it. The checkbox switches them all off and on.
-setting.audio.master_volume.summary 438d87f1 = 
-
+setting.audio.master_volume.summary 438d87f1 = Volume de todas as músicas e sons. Os quatro volumes abaixo são ajustados dentro deste. A caixa de seleção liga ou desliga todos.
 # English: Nature sounds
-setting.audio.nature_sounds.name 61b72575 = 
-
+setting.audio.nature_sounds.name 61b72575 = Sons da natureza
 # English: Nature sounds: time between (s)
-setting.audio.nature_sounds_gap.label 262071a7 = 
-
+setting.audio.nature_sounds_gap.label 262071a7 = Sons da natureza: intervalo (s)
 # English: About how many seconds pass from the end of one to the start of the next.
-setting.audio.nature_sounds_gap.summary 981f1ee5 = 
-
+setting.audio.nature_sounds_gap.summary 981f1ee5 = Tempo aproximado, em segundos, entre o fim de um som e o início do próximo.
 # English: Save report screenshot
-setting.debug.report_key.label 1e27ee5a = 
-
+setting.debug.report_key.label 1e27ee5a = Salvar captura para relatório
 # English: When something odd is on the screen: marks the log and saves the picture shown, for a problem report.
-setting.debug.report_key.summary ef77fb29 = 
-
+setting.debug.report_key.summary ef77fb29 = Quando algo estranho aparecer na tela, marca o registro e salva a imagem exibida para um relato de problema.
 # English: Save screenshot
-setting.debug.screenshot_key.label 474bb293 = 
-
+setting.debug.screenshot_key.label 474bb293 = Salvar captura de tela
 # English: Saves the game's picture as a PNG file in the shots folder in {product}'s folder.
-setting.debug.screenshot_key.summary 7794bc4b = 
-
+setting.debug.screenshot_key.summary 7794bc4b = Salva a imagem do jogo como PNG na pasta shots, dentro da pasta do {product}.
 # English: Ambient sounds
-setting.game.ambient_volume.label b19bdde6 = 
-
+setting.game.ambient_volume.label b19bdde6 = Sons ambientes
 # English: The city's background sounds: birds, water, workshops. The slider sets their volume; how often they play is set below.
-setting.game.ambient_volume.summary a515182f = 
-
+setting.game.ambient_volume.summary a515182f = Sons de fundo da cidade: pássaros, água e oficinas. O controle ajusta o volume; a frequência é definida abaixo.
 # English: Auto defend
-setting.game.auto_defend.label abb0ee97 = 
-
+setting.game.auto_defend.label abb0ee97 = Defesa automática
 # English: Autosave
-setting.game.autosave.label 97d14ff6 = 
-
+setting.game.autosave.label 97d14ff6 = Salvamento automático
 # English: The game saves your city by itself from time to time, as its own Autosave option does.
-setting.game.autosave.summary 716feff8 = 
-
+setting.game.autosave.summary 716feff8 = O jogo salva sua cidade de tempos em tempos, como na opção de salvamento automático original.
 # English: Difficulty
-setting.game.difficulty.label be44133e = 
-
+setting.game.difficulty.label be44133e = Dificuldade
 # English: Game speed
-setting.game.game_speed.label 2e6651c0 = 
-
+setting.game.game_speed.label 2e6651c0 = Velocidade do jogo
 # English: How fast the game runs.
-setting.game.game_speed.summary 45241205 = 
-
+setting.game.game_speed.summary 45241205 = A velocidade de execução do jogo.
 # English: A shorter message, in fewer and plainer words.
-setting.game.messages.choice.condensed bf73c847 = 
-
+setting.game.messages.choice.condensed bf73c847 = Mensagem mais curta, com menos palavras e mais simples.
 # English: The whole message, written out in full.
-setting.game.messages.choice.full f16b45dc = 
-
+setting.game.messages.choice.full f16b45dc = Mensagem completa, escrita por extenso.
 # English: No message of this kind.
-setting.game.messages.choice.off 27d75cc8 = 
-
+setting.game.messages.choice.off 27d75cc8 = Não mostrar este tipo de mensagem.
 # English: Music
-setting.game.music.label 6eb00b4b = 
-
+setting.game.music.label 6eb00b4b = Música
 # English: The music. The slider sets its volume.
-setting.game.music.summary dfba230b = 
-
+setting.game.music.summary dfba230b = A música. O controle ajusta o volume.
 # English: Scroll speed
-setting.game.scroll_speed.label 2632882d = 
-
+setting.game.scroll_speed.label 2632882d = Velocidade de rolagem
 # English: How fast the view moves when you scroll the city.
-setting.game.scroll_speed.summary 186ffba4 = 
-
+setting.game.scroll_speed.summary 186ffba4 = A velocidade com que a visão se move ao percorrer a cidade.
 # English: General sounds
-setting.game.sound_effects.label 2bf6ffbc = 
-
+setting.game.sound_effects.label 2bf6ffbc = Efeitos sonoros
 # English: The sounds of the buildings, the people and the buttons. The slider sets their volume.
-setting.game.sound_effects.summary e1068791 = 
-
+setting.game.sound_effects.summary e1068791 = Sons das construções, das pessoas e dos botões. O controle ajusta o volume.
 # English: Speech
-setting.game.speech.label 3565fcc6 = 
-
+setting.game.speech.label 3565fcc6 = Vozes
 # English: The spoken voices. The slider sets their volume.
-setting.game.speech.summary 5512e8bb = 
-
+setting.game.speech.summary 5512e8bb = As vozes faladas. O controle ajusta o volume.
 # English: Autosave: how many
-setting.gameplay.autosave_count.name f1c0cefe = 
-
+setting.gameplay.autosave_count.name f1c0cefe = Salvamento automático: quantidade
 # English: How many autosaves are kept. The newest ends in _1, the one before it in _2, and so on; when there are more, the oldest is deleted.
-setting.gameplay.autosave_count.summary 57c6aa26 = 
-
+setting.gameplay.autosave_count.summary 57c6aa26 = Quantidade de salvamentos automáticos mantidos. O mais recente termina em _1, o anterior em _2 e assim por diante; quando há muitos, o mais antigo é excluído.
 # English: Every month.
-setting.gameplay.autosave_interval.choice.1 0cdde98c = 
-
+setting.gameplay.autosave_interval.choice.1 0cdde98c = Todo mês.
 # English: Once a year.
-setting.gameplay.autosave_interval.choice.12 0979f171 = 
-
+setting.gameplay.autosave_interval.choice.12 0979f171 = Uma vez por ano.
 # English: Every 2 months.
-setting.gameplay.autosave_interval.choice.2 a7d65aa5 = 
-
+setting.gameplay.autosave_interval.choice.2 a7d65aa5 = A cada 2 meses.
 # English: Every 3 months.
-setting.gameplay.autosave_interval.choice.3 0b2aa747 = 
-
+setting.gameplay.autosave_interval.choice.3 0b2aa747 = A cada 3 meses.
 # English: Twice a year, in the same months as the original game.
-setting.gameplay.autosave_interval.choice.6 da0f90ef = 
-
+setting.gameplay.autosave_interval.choice.6 da0f90ef = Duas vezes por ano, nos mesmos meses do jogo original.
 # English: Autosave: how often
-setting.gameplay.autosave_interval.name aae21f9e = 
-
+setting.gameplay.autosave_interval.name aae21f9e = Salvamento automático: frequência
 # English: Drag scrolling
-setting.gameplay.drag_scroll.name 0df88a7a = 
-
+setting.gameplay.drag_scroll.name 0df88a7a = Arrastar para rolar
 # English: Hold the middle mouse button over the city and move the mouse: the city follows it. A click without moving goes back to 100% zoom.
-setting.gameplay.drag_scroll.summary 12e6ac22 = 
-
+setting.gameplay.drag_scroll.summary 12e6ac22 = Mantenha o botão do meio do mouse pressionado sobre a cidade e mova o mouse: a cidade acompanha o movimento. Um clique sem mover retorna o zoom a 100%.
 # English: Edge scrolling: width
-setting.gameplay.edge_scroll_width.name 7ec463cb = 
-
+setting.gameplay.edge_scroll_width.name 7ec463cb = Rolagem na borda: largura
 # English: How close to the edge of the screen the cursor scrolls the city, in pixels. 1 is the original; 0 turns edge scrolling off (the arrow keys and dragging still scroll).
-setting.gameplay.edge_scroll_width.summary cb6728c2 = 
-
+setting.gameplay.edge_scroll_width.summary cb6728c2 = A distância da borda da tela em que o cursor faz a cidade rolar, em pixels. 1 é o valor original; 0 desativa a rolagem na borda (as setas e o arraste ainda funcionam).
 # English: px
-setting.gameplay.edge_scroll_width.unit 6ee2cc10 = 
-
+setting.gameplay.edge_scroll_width.unit 6ee2cc10 = px
 # English: 100% is one step faster than 90%.
-setting.gameplay.full_speed.choice.capped 9d32b4d2 = 
-
+setting.gameplay.full_speed.choice.capped 9d32b4d2 = 100% é um nível acima de 90%.
 # English: Steady
-setting.gameplay.full_speed.choice.capped.short b3ee96c9 = 
-
+setting.gameplay.full_speed.choice.capped.short b3ee96c9 = Constante
 # English: As fast as your computer can go, as in the original game.
-setting.gameplay.full_speed.choice.original d702ed60 = 
-
+setting.gameplay.full_speed.choice.original d702ed60 = Tão rápido quanto o computador permitir, como no jogo original.
 # English: Original
-setting.gameplay.full_speed.choice.original.short 88d759ea = 
-
+setting.gameplay.full_speed.choice.original.short 88d759ea = Original
 # English: Game speed behavior
-setting.gameplay.full_speed.name b5344cc0 = 
-
+setting.gameplay.full_speed.name b5344cc0 = Comportamento da velocidade máxima
 # English: How 100% speed behaves. In the original game, 100% is as fast as your computer can go, which on today's computers is often far faster than 90%. Other speeds are not affected.
-setting.gameplay.full_speed.summary f9063591 = 
-
+setting.gameplay.full_speed.summary f9063591 = Como funciona a velocidade de 100%. No jogo original, 100% é tão rápido quanto o computador permitir, muitas vezes bem mais rápido que 90% nos computadores atuais. As outras velocidades não são afetadas.
 # English: Steady game speed
-setting.gameplay.keep_speed.name 513e6845 = 
-
+setting.gameplay.keep_speed.name 513e6845 = Velocidade constante
 # English: The game keeps the speed you set instead of slowing down at high resolutions or in large cities.
-setting.gameplay.keep_speed.summary d019e4a4 = 
-
+setting.gameplay.keep_speed.summary d019e4a4 = O jogo mantém a velocidade definida em vez de desacelerar em resoluções altas ou cidades grandes.
 # English: New messages are dropped, as in the original game: requests and other news never appear.
-setting.gameplay.message_list_full.choice.original 022b888c = 
-
+setting.gameplay.message_list_full.choice.original 022b888c = Novas mensagens são descartadas, como no jogo original: pedidos e outras notícias nunca aparecem.
 # English: Original
-setting.gameplay.message_list_full.choice.original.short 88d759ea = 
-
+setting.gameplay.message_list_full.choice.original.short 88d759ea = Original
 # English: The oldest message is removed to make room, so new messages keep appearing.
-setting.gameplay.message_list_full.choice.remove_oldest 1684fb4b = 
-
+setting.gameplay.message_list_full.choice.remove_oldest 1684fb4b = A mensagem mais antiga é removida para dar lugar a novas mensagens.
 # English: Remove oldest
-setting.gameplay.message_list_full.choice.remove_oldest.short 4247f264 = 
-
+setting.gameplay.message_list_full.choice.remove_oldest.short 4247f264 = Remover mais antiga
 # English: Full message list
-setting.gameplay.message_list_full.name 041084df = 
-
+setting.gameplay.message_list_full.name 041084df = Lista de mensagens cheia
 # English: The game keeps at most 1,000 messages. This sets what happens when the list is full.
-setting.gameplay.message_list_full.summary 5880482d = 
-
+setting.gameplay.message_list_full.summary 5880482d = O jogo mantém no máximo 1.000 mensagens. Define o que acontece quando a lista fica cheia.
 # English: Simulate while scrolling
-setting.gameplay.simulate_while_scrolling.name d9f9e047 = 
-
+setting.gameplay.simulate_while_scrolling.name d9f9e047 = Simular durante a rolagem
 # English: The city goes on while the view scrolls. Off: it stands still while scrolling, as in the original.
-setting.gameplay.simulate_while_scrolling.summary adddeebd = 
-
+setting.gameplay.simulate_while_scrolling.summary adddeebd = A cidade continua funcionando enquanto a visão rola. Desativado: ela para durante a rolagem, como no jogo original.
 # English: Smooth scrolling
-setting.gameplay.smooth_scroll.name f62e8490 = 
-
+setting.gameplay.smooth_scroll.name f62e8490 = Rolagem suave
 # English: The city scrolls pixel by pixel, easing in and out, at a steady speed for each scroll speed setting. Off: the game's steps of whole tiles.
-setting.gameplay.smooth_scroll.summary f669f1cc = 
-
+setting.gameplay.smooth_scroll.summary f669f1cc = A cidade rola pixel a pixel, acelerando e desacelerando, com velocidade constante para cada ajuste. Desativado: usa os passos de blocos inteiros do jogo.
 # English: Recall army group 1
-setting.keys.army_recall_1.name 7bc07ce6 = 
-
+setting.keys.army_recall_1.name 7bc07ce6 = Recuperar grupo do exército 1
 # English: Recall army group 2
-setting.keys.army_recall_2.name 661cc43d = 
-
+setting.keys.army_recall_2.name 661cc43d = Recuperar grupo do exército 2
 # English: Recall army group 3
-setting.keys.army_recall_3.name 34942d07 = 
-
+setting.keys.army_recall_3.name 34942d07 = Recuperar grupo do exército 3
 # English: Recall army group 4
-setting.keys.army_recall_4.name 4ac1614c = 
-
+setting.keys.army_recall_4.name 4ac1614c = Recuperar grupo do exército 4
 # English: Recall army group 5
-setting.keys.army_recall_5.name 286222e8 = 
-
+setting.keys.army_recall_5.name 286222e8 = Recuperar grupo do exército 5
 # English: Set army group 1
-setting.keys.army_set_1.name ec6a9aa1 = 
-
+setting.keys.army_set_1.name ec6a9aa1 = Definir grupo do exército 1
 # English: Set army group 2
-setting.keys.army_set_2.name e298555b = 
-
+setting.keys.army_set_2.name e298555b = Definir grupo do exército 2
 # English: Set army group 3
-setting.keys.army_set_3.name 76e44f88 = 
-
+setting.keys.army_set_3.name 76e44f88 = Definir grupo do exército 3
 # English: Set army group 4
-setting.keys.army_set_4.name e9cfaf81 = 
-
+setting.keys.army_set_4.name e9cfaf81 = Definir grupo do exército 4
 # English: Set army group 5
-setting.keys.army_set_5.name 34a7f077 = 
-
+setting.keys.army_set_5.name 34a7f077 = Definir grupo do exército 5
 # English: Go to bookmark 1
-setting.keys.bookmark_go_1.name 68adee99 = 
-
+setting.keys.bookmark_go_1.name 68adee99 = Ir para marcador 1
 # English: Go to bookmark 2
-setting.keys.bookmark_go_2.name 38db23cb = 
-
+setting.keys.bookmark_go_2.name 38db23cb = Ir para marcador 2
 # English: Go to bookmark 3
-setting.keys.bookmark_go_3.name 9e8882e5 = 
-
+setting.keys.bookmark_go_3.name 9e8882e5 = Ir para marcador 3
 # English: Go to bookmark 4
-setting.keys.bookmark_go_4.name 2e7be853 = 
-
+setting.keys.bookmark_go_4.name 2e7be853 = Ir para marcador 4
 # English: Set bookmark 1
-setting.keys.bookmark_set_1.name fb20c60e = 
-
+setting.keys.bookmark_set_1.name fb20c60e = Definir marcador 1
 # English: Set bookmark 2
-setting.keys.bookmark_set_2.name 3d083a45 = 
-
+setting.keys.bookmark_set_2.name 3d083a45 = Definir marcador 2
 # English: Set bookmark 3
-setting.keys.bookmark_set_3.name 96052d46 = 
-
+setting.keys.bookmark_set_3.name 96052d46 = Definir marcador 3
 # English: Set bookmark 4
-setting.keys.bookmark_set_4.name 46f4ee14 = 
-
+setting.keys.bookmark_set_4.name 46f4ee14 = Definir marcador 4
 # English: Building menu 1
-setting.keys.category_1.name 42ec1a69 = 
-
+setting.keys.category_1.name 42ec1a69 = Menu de construções 1
 # English: Building menu 10
-setting.keys.category_10.name 8437c555 = 
-
+setting.keys.category_10.name 8437c555 = Menu de construções 10
 # English: Building menu 11
-setting.keys.category_11.name 6be593cd = 
-
+setting.keys.category_11.name 6be593cd = Menu de construções 11
 # English: Building menu 2
-setting.keys.category_2.name 55f8ffdb = 
-
+setting.keys.category_2.name 55f8ffdb = Menu de construções 2
 # English: Building menu 3
-setting.keys.category_3.name 0b99a986 = 
-
+setting.keys.category_3.name 0b99a986 = Menu de construções 3
 # English: Building menu 4
-setting.keys.category_4.name 6acd2142 = 
-
+setting.keys.category_4.name 6acd2142 = Menu de construções 4
 # English: Building menu 5
-setting.keys.category_5.name da526015 = 
-
+setting.keys.category_5.name da526015 = Menu de construções 5
 # English: Building menu 6
-setting.keys.category_6.name 568d3d1c = 
-
+setting.keys.category_6.name 568d3d1c = Menu de construções 6
 # English: Building menu 7
-setting.keys.category_7.name 7d33b89f = 
-
+setting.keys.category_7.name 7d33b89f = Menu de construções 7
 # English: Building menu 8
-setting.keys.category_8.name d00e443f = 
-
+setting.keys.category_8.name d00e443f = Menu de construções 8
 # English: Building menu 9
-setting.keys.category_9.name 2a05b11b = 
-
+setting.keys.category_9.name 2a05b11b = Menu de construções 9
 # English: Hold building preview
-setting.keys.hold_preview.name 0dbcadb6 = 
-
+setting.keys.hold_preview.name 0dbcadb6 = Manter prévia da construção
 # English: Open Options
-setting.keys.open_options.name 23010764 = 
-
+setting.keys.open_options.name 23010764 = Abrir opções
 # English: Overlay: distribution
-setting.keys.overlay_distribution.name 8f4818cb = 
-
+setting.keys.overlay_distribution.name 8f4818cb = Sobreposição: distribuição
 # English: Overlay: hazards
-setting.keys.overlay_hazards.name d025b14b = 
-
+setting.keys.overlay_hazards.name d025b14b = Sobreposição: perigos
 # English: Overlay: industry
-setting.keys.overlay_industry.name bbd524e4 = 
-
+setting.keys.overlay_industry.name bbd524e4 = Sobreposição: indústria
 # English: Overlay: problems
-setting.keys.overlay_problems.name 898faa01 = 
-
+setting.keys.overlay_problems.name 898faa01 = Sobreposição: problemas
 # English: Overlay: security
-setting.keys.overlay_security.name bc9af36d = 
-
+setting.keys.overlay_security.name bc9af36d = Sobreposição: segurança
 # English: Overlay: supplies
-setting.keys.overlay_supplies.name cc7d6745 = 
-
+setting.keys.overlay_supplies.name cc7d6745 = Sobreposição: suprimentos
 # English: Overlay: unrest
-setting.keys.overlay_unrest.name c8b0eb32 = 
-
+setting.keys.overlay_unrest.name c8b0eb32 = Sobreposição: agitação
 # English: Overlay: water
-setting.keys.overlay_water.name cc611aae = 
-
+setting.keys.overlay_water.name cc611aae = Sobreposição: água
 # English: Toggle pause
-setting.keys.pause.name 1e2039fc = 
-
+setting.keys.pause.name 1e2039fc = Alternar pausa
 # English: Rotate building
-setting.keys.rotate_building.name 3fe33a20 = 
-
+setting.keys.rotate_building.name 3fe33a20 = Girar construção
 # English: Rotate map left
-setting.keys.rotate_map_left.name 8ba5249a = 
-
+setting.keys.rotate_map_left.name 8ba5249a = Girar mapa para a esquerda
 # English: Rotate map to north
-setting.keys.rotate_map_north.name f7eecc13 = 
-
+setting.keys.rotate_map_north.name f7eecc13 = Girar mapa para o norte
 # English: Rotate map right
-setting.keys.rotate_map_right.name f0c267da = 
-
+setting.keys.rotate_map_right.name f0c267da = Girar mapa para a direita
 # English: Scroll down
-setting.keys.scroll_down.name 0fe90a93 = 
-
+setting.keys.scroll_down.name 0fe90a93 = Rolar para baixo
 # English: Scroll left
-setting.keys.scroll_left.name 35dfa104 = 
-
+setting.keys.scroll_left.name 35dfa104 = Rolar para a esquerda
 # English: Scroll right
-setting.keys.scroll_right.name 366bd578 = 
-
+setting.keys.scroll_right.name 366bd578 = Rolar para a direita
 # English: Scroll up
-setting.keys.scroll_up.name b6492185 = 
-
+setting.keys.scroll_up.name b6492185 = Rolar para cima
 # English: Decrease game speed
-setting.keys.speed_down.name aa9951f3 = 
-
+setting.keys.speed_down.name aa9951f3 = Diminuir velocidade do jogo
 # English: Increase game speed
-setting.keys.speed_up.name 40d232a3 = 
-
+setting.keys.speed_up.name 40d232a3 = Aumentar velocidade do jogo
 # English: Toggle current overlay
-setting.keys.toggle_overlay.name 61128e59 = 
-
+setting.keys.toggle_overlay.name 61128e59 = Alternar sobreposição atual
 # English: Save full city screenshot
-setting.ui.city_picture_key.label 08babe3b = 
-
+setting.ui.city_picture_key.label 08babe3b = Salvar captura da cidade inteira
 # English: Saves the whole city as one picture in the shots folder; the game stops for a moment while it is drawn.
-setting.ui.city_picture_key.summary 92e64e5b = 
-
+setting.ui.city_picture_key.summary 92e64e5b = Salva a cidade inteira como uma única imagem na pasta shots; o jogo para por um instante enquanto a imagem é gerada.
 # English: In the middle of the city area.
-setting.ui.info_window.choice.centered 634c0aca = 
-
+setting.ui.info_window.choice.centered 634c0aca = No centro da área da cidade.
 # English: Centered
-setting.ui.info_window.choice.centered.short 739dee74 = 
-
+setting.ui.info_window.choice.centered.short 739dee74 = Centralizada
 # English: Beside the cursor, never past the edges of the screen.
-setting.ui.info_window.choice.cursor 78cfa1dd = 
-
+setting.ui.info_window.choice.cursor 78cfa1dd = Ao lado do cursor, sem ultrapassar as bordas da tela.
 # English: Beside the cursor
-setting.ui.info_window.choice.cursor.short 48c2478d = 
-
+setting.ui.info_window.choice.cursor.short 48c2478d = Junto ao cursor
 # English: The window opens at the bottom when the cursor is in the upper half of the screen, and at the top when it is in the lower half, as in the original game.
-setting.ui.info_window.choice.original 3368eeb6 = 
-
+setting.ui.info_window.choice.original 3368eeb6 = A janela abre embaixo quando o cursor está na metade superior da tela e em cima quando está na metade inferior, como no jogo original.
 # English: Original
-setting.ui.info_window.choice.original.short 88d759ea = 
-
+setting.ui.info_window.choice.original.short 88d759ea = Original
 # English: Building info window
-setting.ui.info_window.name 7d924502 = 
-
+setting.ui.info_window.name 7d924502 = Janela de informações da construção
 # English: Where the window opens when you right-click a building. Applies to the next window you open.
-setting.ui.info_window.summary e2e72a89 = 
-
+setting.ui.info_window.summary e2e72a89 = Onde a janela abre ao clicar com o botão direito em uma construção. Aplica-se à próxima janela aberta.
 # English: The game's intro movie plays when the game starts.
-setting.ui.intro_movie.choice.play 391f6d70 = 
-
+setting.ui.intro_movie.choice.play 391f6d70 = O vídeo de abertura é reproduzido quando o jogo começa.
 # English: Play
-setting.ui.intro_movie.choice.play.short 436e6101 = 
-
+setting.ui.intro_movie.choice.play.short 436e6101 = Reproduzir
 # English: The game starts at the main menu.
-setting.ui.intro_movie.choice.skip e0c47a3f = 
-
+setting.ui.intro_movie.choice.skip e0c47a3f = O jogo inicia no menu principal.
 # English: Skip
-setting.ui.intro_movie.choice.skip.short 28d03596 = 
-
+setting.ui.intro_movie.choice.skip.short 28d03596 = Pular
 # English: Intro movie
-setting.ui.intro_movie.name fc6e59b0 = 
-
+setting.ui.intro_movie.name fc6e59b0 = Vídeo de abertura
 # English: The language Windows uses, if there is a pack for it. Otherwise English.
-setting.ui.language.choice.auto e2d681d4 = 
-
+setting.ui.language.choice.auto e2d681d4 = O idioma usado pelo Windows, se houver um pacote disponível. Caso contrário, inglês.
 # English: Auto
-setting.ui.language.choice.auto.short 02862497 = 
-
+setting.ui.language.choice.auto.short 02862497 = Automático
 # English: The original English texts.
-setting.ui.language.choice.english 08a1de17 = 
-
+setting.ui.language.choice.english 08a1de17 = Os textos originais em inglês.
 # English: English
-setting.ui.language.choice.english.short ba118bf7 = 
-
+setting.ui.language.choice.english.short ba118bf7 = Inglês
 # English: Language
-setting.ui.language.name a4fe6526 = 
-
+setting.ui.language.name a4fe6526 = Idioma
 # English: The language of the game's texts. It changes when you close this window.
-setting.ui.language.summary e6874537 = 
-
+setting.ui.language.summary e6874537 = Idioma dos textos do jogo. A alteração entra em vigor ao fechar esta janela.
 # English: Save minimap screenshot
-setting.ui.minimap_picture_key.label d3fe1d1d = 
-
+setting.ui.minimap_picture_key.label d3fe1d1d = Salvar captura do minimapa
 # English: Saves the minimap of the whole map as a picture in the shots folder.
-setting.ui.minimap_picture_key.summary 61a6f149 = 
-
+setting.ui.minimap_picture_key.summary 61a6f149 = Salva uma imagem do minimapa do mapa inteiro na pasta shots.
 # English: 1x
-setting.ui.minimap_picture_scale.choice.1.short a048e640 = 
-
+setting.ui.minimap_picture_scale.choice.1.short a048e640 = 1x
 # English: 2x
-setting.ui.minimap_picture_scale.choice.2.short b595b214 = 
-
+setting.ui.minimap_picture_scale.choice.2.short b595b214 = 2x
 # English: 4x
-setting.ui.minimap_picture_scale.choice.4.short ac74f8ab = 
-
+setting.ui.minimap_picture_scale.choice.4.short ac74f8ab = 4x
 # English: Minimap screenshot: size
-setting.ui.minimap_picture_scale.label 69b933cd = 
-
+setting.ui.minimap_picture_scale.label 69b933cd = Captura do minimapa: tamanho
 # English: How large the saved minimap screenshot is, compared with the minimap in the game: 2x is twice as wide and twice as high. It does not change the minimap beside the city.
-setting.ui.minimap_picture_scale.summary 61fce27c = 
-
+setting.ui.minimap_picture_scale.summary 61fce27c = Tamanho da captura do minimapa em comparação com o minimapa do jogo: 2x significa o dobro da largura e da altura. Não altera o minimapa ao lado da cidade.
 # English: Debug panel
-setting.ui.panel_key.label 782e806b = 
-
+setting.ui.panel_key.label 782e806b = Painel de depuração
 # English: Opens and closes {product}'s panel for testing and finding problems. Most settings are in Options.
-setting.ui.panel_key.summary 5b74b804 = 
-
+setting.ui.panel_key.summary 5b74b804 = Abre e fecha o painel do {product} para testes e investigação de problemas. A maioria das configurações fica em Opções.
 # English: Extra controls and info below side panel
-setting.ui.side_extras.name 06586ec9 = 
-
+setting.ui.side_extras.name 06586ec9 = Controles e informações extras abaixo do painel lateral
 # English: Adds game speed controls and info below the side panel, such as unemployment, invasions and the status of heroes or gods. Needs a game drawn taller than about 820 pixels.
-setting.ui.side_extras.summary 30fefed5 = 
-
+setting.ui.side_extras.summary 30fefed5 = Adiciona controles de velocidade e informações abaixo do painel lateral, como desemprego, invasões e estado de heróis ou deuses. Requer uma janela do jogo com altura superior a cerca de 820 pixels.
 # English: City background: blur
-setting.video.background_blur.name 35ecb8df = 
-
+setting.video.background_blur.name 35ecb8df = Plano de fundo da cidade: desfoque
 # English: How much the picture of your city behind the menus is blurred. 0: not at all.
-setting.video.background_blur.summary 3e882cc7 = 
-
+setting.video.background_blur.summary 3e882cc7 = Intensidade do desfoque da imagem da cidade atrás dos menus. 0: sem desfoque.
 # English: City background: brightness
-setting.video.background_brightness.name c69728d3 = 
-
+setting.video.background_brightness.name c69728d3 = Plano de fundo da cidade: brilho
 # English: How bright the picture of your city behind the menus is. 100 with no blur: the city as it is.
-setting.video.background_brightness.summary 85bb48d2 = 
-
+setting.video.background_brightness.summary 85bb48d2 = Brilho da imagem da cidade atrás dos menus. 100 sem desfoque: cidade como ela é.
 # English: Starting city zoom (%)
-setting.video.city_zoom.name 87e1ac87 = 
-
+setting.video.city_zoom.name 87e1ac87 = Zoom inicial da cidade (%)
 # English: The city's zoom when the game starts. Above 100 you see more of the city, below 100 it is larger. While playing, zoom with the mouse wheel over the city; the middle mouse button goes back to 100.
-setting.video.city_zoom.summary 91dcb1e7 = 
-
+setting.video.city_zoom.summary 91dcb1e7 = Zoom da cidade ao iniciar o jogo. Acima de 100, você vê mais da cidade; abaixo, ela fica maior. Durante o jogo, use a roda do mouse sobre a cidade; o botão do meio retorna a 100.
 # English: Each pixel on the screen is the average of the city's pixels it covers: smooth.
-setting.video.city_zoom_shrink.choice.average ad1f1840 = 
-
+setting.video.city_zoom_shrink.choice.average ad1f1840 = Cada pixel da tela é a média dos pixels da cidade que cobre: imagem suave.
 # English: Average
-setting.video.city_zoom_shrink.choice.average.short b38ae2c5 = 
-
+setting.video.city_zoom_shrink.choice.average.short b38ae2c5 = Média
 # English: Each pixel on the screen is one of the city's pixels: sharper, but it may shimmer while the view moves.
-setting.video.city_zoom_shrink.choice.nearest 3b1585d3 = 
-
+setting.video.city_zoom_shrink.choice.nearest 3b1585d3 = Cada pixel da tela corresponde a um pixel da cidade: mais nítido, mas pode cintilar enquanto a visão se move.
 # English: Nearest
-setting.video.city_zoom_shrink.choice.nearest.short 7e704c0b = 
-
+setting.video.city_zoom_shrink.choice.nearest.short 7e704c0b = Mais próximo
 # English: City zoom: shrinking
-setting.video.city_zoom_shrink.name 07fd47a7 = 
-
+setting.video.city_zoom_shrink.name 07fd47a7 = Zoom da cidade: redução
 # English: Above 100% zoom: how the city is made smaller on the screen.
-setting.video.city_zoom_shrink.summary 8827838a = 
-
+setting.video.city_zoom_shrink.summary 8827838a = Com zoom acima de 100%: como a cidade é reduzida na tela.
 # English: Off
-setting.video.colorblind_mode.choice.off.short ca7981b4 = 
-
+setting.video.colorblind_mode.choice.off.short ca7981b4 = Desativado
 # English: On
-setting.video.colorblind_mode.choice.on.short 13001175 = 
-
+setting.video.colorblind_mode.choice.on.short 13001175 = Ativado
 # English: Colorblind mode
-setting.video.colorblind_mode.name 7a21371d = 
-
+setting.video.colorblind_mode.name 7a21371d = Modo para daltonismo
 # English: Colors that are easier to tell apart with color blindness, for the building preview while you place a building.
-setting.video.colorblind_mode.summary 51f275d8 = 
-
+setting.video.colorblind_mode.summary 51f275d8 = Cores mais fáceis de distinguir por pessoas com daltonismo na prévia de construção.
 # English: In a fret border, black around it.
-setting.video.loading_screen.choice.framed 26d208a2 = 
-
+setting.video.loading_screen.choice.framed 26d208a2 = Dentro de uma moldura decorativa, com bordas pretas.
 # English: Framed
-setting.video.loading_screen.choice.framed.short b0214719 = 
-
+setting.video.loading_screen.choice.framed.short b0214719 = Emoldurada
 # English: The game's own picture, black around it, as the game shows it on a wide screen.
-setting.video.loading_screen.choice.original d92cf5b9 = 
-
+setting.video.loading_screen.choice.original d92cf5b9 = Imagem original do jogo, com bordas pretas, como exibida em uma tela ampla.
 # English: Original
-setting.video.loading_screen.choice.original.short 88d759ea = 
-
+setting.video.loading_screen.choice.original.short 88d759ea = Original
 # English: Loading screens
-setting.video.loading_screen.name 98ec01d3 = 
-
+setting.video.loading_screen.name 98ec01d3 = Telas de carregamento
 # English: How the pictures shown while a game loads look.
-setting.video.loading_screen.summary 85318ca5 = 
-
+setting.video.loading_screen.summary 85318ca5 = Aparência das imagens exibidas durante o carregamento.
 # English: City
-setting.video.menu_screens.choice.city.short fc33f732 = 
-
+setting.video.menu_screens.choice.city.short fc33f732 = Cidade
 # English: In a fret border, black around it.
-setting.video.menu_screens.choice.framed 26d208a2 = 
-
+setting.video.menu_screens.choice.framed 26d208a2 = Dentro de uma moldura decorativa, com bordas pretas.
 # English: Framed
-setting.video.menu_screens.choice.framed.short b0214719 = 
-
+setting.video.menu_screens.choice.framed.short b0214719 = Emoldurada
 # English: The game's own picture, black around it, as the game shows it on a wide screen.
-setting.video.menu_screens.choice.original d92cf5b9 = 
-
+setting.video.menu_screens.choice.original d92cf5b9 = Imagem original do jogo, com bordas pretas, como exibida em uma tela ampla.
 # English: Original
-setting.video.menu_screens.choice.original.short 88d759ea = 
-
+setting.video.menu_screens.choice.original.short 88d759ea = Original
 # English: In a fret border on the game's own panel pattern.
-setting.video.menu_screens.choice.panel a25df5bd = 
-
+setting.video.menu_screens.choice.panel a25df5bd = Dentro de uma moldura decorativa com o padrão do painel do jogo.
 # English: Panel
-setting.video.menu_screens.choice.panel.short d0d91173 = 
-
+setting.video.menu_screens.choice.panel.short d0d91173 = Painel
 # English: Menu screens
-setting.video.menu_screens.name 27565b37 = 
-
+setting.video.menu_screens.name 27565b37 = Telas de menu
 # English: At most 60 frames per second.
-setting.video.present.choice.cap60 b760f115 = 
-
+setting.video.present.choice.cap60 b760f115 = No máximo 60 quadros por segundo.
 # English: 60 fps
-setting.video.present.choice.cap60.short 225e1c6a = 
-
+setting.video.present.choice.cap60.short 225e1c6a = 60 fps
 # English: Every time your monitor refreshes. The smoothest picture.
-setting.video.present.choice.display 367d4ee1 = 
-
+setting.video.present.choice.display 367d4ee1 = A cada atualização do monitor. Imagem mais suave.
 # English: Display
-setting.video.present.choice.display.short 34e108c0 = 
-
+setting.video.present.choice.display.short 34e108c0 = Monitor
 # English: About 20 frames per second, as in the original game. This window is not available then: the game's own options are used.
-setting.video.present.choice.original 891ce0b5 = 
-
+setting.video.present.choice.original 891ce0b5 = Cerca de 20 quadros por segundo, como no jogo original. Esta janela não fica disponível; são usadas as opções do próprio jogo.
 # English: Original
-setting.video.present.choice.original.short 88d759ea = 
-
+setting.video.present.choice.original.short 88d759ea = Original
 # English: Frame output
-setting.video.present.name 85f752a3 = 
-
+setting.video.present.name 85f752a3 = Apresentação de quadros
 # English: How often the picture on your screen is redrawn. The game itself runs at the same speed with each choice.
-setting.video.present.summary dd982d52 = 
-
+setting.video.present.summary dd982d52 = Com que frequência a imagem da tela é redesenhada. A velocidade do jogo é a mesma em todas as opções.
 # English: Direct3D 11, or Direct3D 9 if Direct3D 11 cannot start.
-setting.video.renderer.choice.auto b8af38a8 = 
-
+setting.video.renderer.choice.auto b8af38a8 = Direct3D 11 ou, se não iniciar, Direct3D 9.
 # English: Auto
-setting.video.renderer.choice.auto.short 02862497 = 
-
+setting.video.renderer.choice.auto.short 02862497 = Automático
 # English: Direct3D 9
-setting.video.renderer.choice.direct3d.short 5d7ace35 = 
-
+setting.video.renderer.choice.direct3d.short 5d7ace35 = Direct3D 9
 # English: Direct3D 11
-setting.video.renderer.choice.direct3d11.short bc7c35b4 = 
-
+setting.video.renderer.choice.direct3d11.short bc7c35b4 = Direct3D 11
 # English: Renderer
-setting.video.renderer.name 9deb780b = 
-
+setting.video.renderer.name 9deb780b = Renderizador
 # English: What puts the picture on the screen.
-setting.video.renderer.summary acfb361c = 
-
+setting.video.renderer.summary acfb361c = O recurso que desenha a imagem na tela.
 # English: The game is drawn at this size and enlarged to the screen. In a window, this is the window's size.
-setting.video.resolution.choice.* b7a58681 = 
-
+setting.video.resolution.choice.* b7a58681 = O jogo é desenhado neste tamanho e ampliado para a tela. Em uma janela, corresponde ao tamanho da janela.
 # English: The game's own size, enlarged to the screen.
-setting.video.resolution.choice.1024x768 ac224870 = 
-
+setting.video.resolution.choice.1024x768 ac224870 = O tamanho original do jogo, ampliado para a tela.
 # English: The screen's own resolution divided by the display scale.
-setting.video.resolution.choice.scaled 6b99a632 = 
-
+setting.video.resolution.choice.scaled 6b99a632 = A resolução da tela dividida pela escala de exibição.
 # English: Scaled
-setting.video.resolution.choice.scaled.short 24e0a1c8 = 
-
+setting.video.resolution.choice.scaled.short 24e0a1c8 = Escalonada
 # English: Resolution
-setting.video.resolution.name d4055faf = 
-
+setting.video.resolution.name d4055faf = Resolução
 # English: The size the game is drawn at. Menus and loading screens are shown as large as the city.
-setting.video.resolution.summary 72d7888f = 
-
+setting.video.resolution.summary 72d7888f = Tamanho em que o jogo é desenhado. Menus e telas de carregamento ficam do mesmo tamanho que a cidade.
 # English: Display scale
-setting.video.scale.name 87220d74 = 
-
+setting.video.scale.name 87220d74 = Escala de exibição
 # English: How large everything is, menus and loading screens too. A higher value makes everything bigger, but less sharp.\nAuto: the game is drawn 1080 pixels high on a taller screen, never below 1024 x 720.
-setting.video.scale.summary 74bc1dd4 = 
-
+setting.video.scale.summary 74bc1dd4 = Tamanho de todos os elementos, inclusive menus e telas de carregamento. Um valor maior aumenta tudo, mas reduz a nitidez.
+Automática: o jogo é desenhado com 1080 pixels de altura em telas mais altas, nunca abaixo de 1024 x 720.
 # English: Smooth, but less sharp.
-setting.video.scaling.choice.linear 3978c09e = 
-
+setting.video.scaling.choice.linear 3978c09e = Suave, mas menos nítida.
 # English: Linear
-setting.video.scaling.choice.linear.short e6950b45 = 
-
+setting.video.scaling.choice.linear.short e6950b45 = Linear
 # English: Plain pixels. Some are a screen pixel wider than others.
-setting.video.scaling.choice.nearest 89225709 = 
-
+setting.video.scaling.choice.nearest 89225709 = Pixels simples. Alguns ficam um pixel da tela mais largos que outros.
 # English: Nearest
-setting.video.scaling.choice.nearest.short 7e704c0b = 
-
+setting.video.scaling.choice.nearest.short 7e704c0b = Mais próximo
 # English: Sharp: only the edge of each pixel is blended.
-setting.video.scaling.choice.sharp_bilinear f2211a06 = 
-
+setting.video.scaling.choice.sharp_bilinear f2211a06 = Nítido: apenas as bordas de cada pixel são mescladas.
 # English: Sharp bilinear
-setting.video.scaling.choice.sharp_bilinear.short 8fcf2dc5 = 
-
+setting.video.scaling.choice.sharp_bilinear.short 8fcf2dc5 = Bilinear nítido
 # English: Scaling
-setting.video.scaling.name f1766cc4 = 
-
+setting.video.scaling.name f1766cc4 = Redimensionamento
 # English: How the picture is enlarged when the game's pixels are not the screen's: a display scale above 100%, 1024 x 768, the menus, a window. In full screen at 100% all three look the same.
-setting.video.scaling.summary 9d55b2f7 = 
-
+setting.video.scaling.summary 9d55b2f7 = Como a imagem é ampliada quando os pixels do jogo não correspondem aos da tela: escala acima de 100%, 1024 x 768, menus ou janela. Em tela cheia a 100%, as três opções ficam iguais.
 # English: The game covers its monitor, without a border.
-setting.video.window.choice.fullscreen 9f549ca3 = 
-
+setting.video.window.choice.fullscreen 9f549ca3 = O jogo ocupa a tela inteira, sem bordas.
 # English: Full screen
-setting.video.window.choice.fullscreen.short 674fe2ac = 
-
+setting.video.window.choice.fullscreen.short 674fe2ac = Tela cheia
 # English: A window you can move and size. The game is laid out again for its size when you let go.
-setting.video.window.choice.windowed d9dda925 = 
-
+setting.video.window.choice.windowed d9dda925 = Uma janela que pode ser movida e redimensionada. O jogo se reorganiza ao soltar a janela.
 # English: Window
-setting.video.window.choice.windowed.short 19734a1b = 
-
+setting.video.window.choice.windowed.short 19734a1b = Janela
 # English: Window
-setting.video.window.name 19734a1b = 
-
+setting.video.window.name 19734a1b = Janela
 # English: Full screen or a window. F5 switches between them.
-setting.video.window.summary d485b657 = 
-
+setting.video.window.summary d485b657 = Tela cheia ou janela. F5 alterna entre elas.
 # English: Window: keep the cursor inside
-setting.video.window_lock_cursor.name 3c8877e2 = 
-
+setting.video.window_lock_cursor.name 3c8877e2 = Janela: manter cursor dentro
 # English: In a window: the cursor cannot leave the window while you play in it. Switch this off, or press F5, to move or size the window.
-setting.video.window_lock_cursor.summary 981874c7 = 
-
+setting.video.window_lock_cursor.summary 981874c7 = Em uma janela, o cursor não pode sair dela enquanto você joga. Desative esta opção ou pressione F5 para mover ou redimensionar a janela.
 # English: almost ready
-side.almost_ready 1de99db2 = 
-
+side.almost_ready 1de99db2 = quase pronto
 # English: At war
-side.at_war 74fb3b9d = 
-
+side.at_war 74fb3b9d = em guerra
 # English: awaiting sacrifice
-side.awaiting_sacrifice 16fe198b = 
-
+side.awaiting_sacrifice 16fe198b = aguardando sacrifício
 # English: being built
-side.being_built 85eb9c40 = 
-
+side.being_built 85eb9c40 = em construção
 # English: Can come
-side.can_come 3c379f0d = 
-
+side.can_come 3c379f0d = pode vir
 # English: {0} discontented
-side.discontented a7ed8157 = 
-
+side.discontented a7ed8157 = {0} insatisfeitos
 # English: Enemies attacking!
-side.enemies_attacking 78a1a561 = 
-
+side.enemies_attacking 78a1a561 = Inimigos atacando!
 # English: Enemy army
-side.enemy_army 5bbe431c = 
-
+side.enemy_army 5bbe431c = Exército inimigo
 # English: Fighting
-side.fighting 21e2e5c5 = 
-
+side.fighting 21e2e5c5 = lutando
 # English: finishing up
-side.finishing_up 0815ceff = 
-
+side.finishing_up 0815ceff = finalizando
 # English: Gods
-side.gods 0bab90a2 = 
-
+side.gods 0bab90a2 = Deuses
 # English: Heroes
-side.heroes 043298de = 
-
+side.heroes 043298de = Heróis
 # English: In the city
-side.in_city bfb49056 = 
-
+side.in_city bfb49056 = na cidade
 # English: just blessed
-side.just_blessed 094c7223 = 
-
+side.just_blessed 094c7223 = abençoado recentemente
 # English: {0} months
-side.months 89f61e00 = 
-
+side.months 89f61e00 = {0} meses
 # English: needs priests
-side.needs_priests 4369ddef = 
-
+side.needs_priests 4369ddef = precisa de sacerdotes
 # English: needs sacrifice
-side.needs_sacrifice 674a6612 = 
-
+side.needs_sacrifice 674a6612 = precisa de sacrifício
 # English: No known threats
-side.no_threats 67aee85b = 
-
+side.no_threats 67aee85b = Nenhuma ameaça conhecida
 # English: Not ready
-side.not_ready 330010f4 = 
-
+side.not_ready 330010f4 = não está pronto
 # English: not yet
-side.not_yet 3b82aae1 = 
-
+side.not_yet 3b82aae1 = ainda não
 # English: On a quest
-side.on_quest d7f8bfe9 = 
-
+side.on_quest d7f8bfe9 = em missão
 # English: 1 month
-side.one_month cd8c117e = 
-
+side.one_month cd8c117e = 1 mês
 # English: Pause
-side.pause 858e4ba7 = 
-
+side.pause 858e4ba7 = Pausar
 # English: Resting
-side.resting b9500694 = 
-
+side.resting b9500694 = descansando
 # English: Resume
-side.resume d640c742 = 
-
+side.resume d640c742 = Continuar
 # English: too busy
-side.too_busy a377b7e4 = 
-
+side.too_busy a377b7e4 = ocupado demais
 # English: Traveling
-side.traveling c5542c06 = 
-
+side.traveling c5542c06 = viajando
 # English: Unemployed
-side.unemployed c6eab75d = 
-
+side.unemployed c6eab75d = Desempregados
 # English: {0} ({1}%)
-side.unemployed_value c15f93b0 = 
-
+side.unemployed_value c15f93b0 = {0} ({1}%)
 # English: will help
-side.will_help aa66df67 = 
-
+side.will_help aa66df67 = vai ajudar
 # English: with others
-side.with_others e3fe32d9 = 
-
+side.with_others e3fe32d9 = com outros
 # English: Workers needed
-side.workers_needed 23273d5b = 
-
+side.workers_needed 23273d5b = Trabalhadores necessários
 # As the game wrote it: f7ae9041
