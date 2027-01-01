@@ -25,7 +25,7 @@ credits.tip 697ea0a6 = Mostra quem traduziu os idiomas instalados e quem mais aj
 # English: Credits
 credits.title 2a6b24ad = Créditos
 # English: Auto
-dialog.display.auto 02862497 = Automático
+dialog.display.auto 02862497 = Auto
 # English: Resolution: {0} x {1}
 dialog.display.resolution d878c13b = Resolução: {0} x {1}
 # English: Scale: {0}%
@@ -155,7 +155,7 @@ notice.auto_defend_locked 30284e80 = A defesa automática não pode ser alterada
 # English: City screenshot saved in the shots folder.
 notice.city_picture_saved 0ec079f5 = Captura da cidade salva na pasta shots.
 # English: Game not saved: this city is too large for the game's save file.
-notice.city_too_large_to_save 340cd861 = Jogo não salvo: esta cidade é grande demais para o arquivo de salvamento.
+notice.city_too_large_to_save 340cd861 = Não salvo: cidade grande demais.
 # English: Game not saved. The old file is kept.
 notice.game_not_saved af1a86a3 = Jogo não salvo. O arquivo antigo foi mantido.
 # English: The text is back in English.
@@ -173,7 +173,7 @@ notice.parent_incomplete 8868f723 = A cidade natal neste arquivo salvo está inc
 # English: Load a save from before the colony.
 notice.parent_load_earlier 97db9987 = Carregue um jogo salvo de antes da colônia.
 # English: Your home city can't be read. Load an earlier save.
-notice.parent_not_read c95f138b = Não foi possível ler sua cidade natal. Carregue um salvamento anterior.
+notice.parent_not_read c95f138b = Cidade natal ilegível. Carregue um salvamento anterior.
 # English: Home city not saved. Save it under a new name.
 notice.parent_not_saved a03ced1f = Cidade natal não salva. Salve-a com outro nome.
 # English: Please don't go on to the next episode.
@@ -195,23 +195,23 @@ notice.save_damaged 0fc399f0 = Não foi possível abrir: o arquivo salvo está d
 # English: Can't open now: the disk may be full.
 notice.save_disk_full 6a979cd6 = Não foi possível abrir agora: o disco pode estar cheio.
 # English: Can't open: this save is from a newer version.
-notice.save_from_newer_version 8b3986ac = Não foi possível abrir: este salvamento é de uma versão mais recente.
+notice.save_from_newer_version 8b3986ac = Salvamento de versão mais recente; não foi possível abrir.
 # English: Can't open: another program may be using it.
-notice.save_in_use 94e3fd71 = Não foi possível abrir: outro programa pode estar usando o arquivo.
+notice.save_in_use 94e3fd71 = Arquivo em uso por outro programa; não foi possível abrir.
 # English: Can't open now: this city is too large.
 notice.save_needs_larger_limits 3b039604 = Não foi possível abrir agora: esta cidade é grande demais.
 # English: Can't open now: please restart the game.
 notice.save_restart d5b619a8 = Não foi possível abrir agora: reinicie o jogo.
 # English: {0} could not be opened. The game is using its default settings, and changes are not saved. Restart the game to try again.
-notice.settings_not_read d594a909 = Não foi possível abrir {0}. O jogo está usando as configurações padrão, e as alterações não serão salvas. Reinicie o jogo para tentar novamente.
+notice.settings_not_read d594a909 = Não foi possível ler {0}; usando padrões. Reinicie para tentar novamente.
 # English: Your changes could not be saved to {0}. They stay active until you close the game.
-notice.settings_not_saved e40c1ac3 = Não foi possível salvar suas alterações em {0}. Elas continuarão ativas até você fechar o jogo.
+notice.settings_not_saved e40c1ac3 = Alterações em {0} não salvas; valem até fechar o jogo.
 # English: Untested {0}: {1} was made for the {2}. With a patched exe, some features may not work.
-notice.untested_exe 972251a3 = Versão {0} não testada: {1} foi feito para {2}. Alguns recursos podem não funcionar com um executável modificado.
+notice.untested_exe 972251a3 = Versão {0} não testada: {1} é para {2}; recursos podem falhar com exe modificado.
 # English: Zoom: {0}%
 notice.zoom b70cd351 = Zoom: {0}%
 # English: Auto
-options.auto 02862497 = Automático
+options.auto 02862497 = Auto
 # English: Apply
 options.button.apply 31e392d1 = Aplicar
 # English: Cancel
@@ -412,7 +412,7 @@ setting.gameplay.autosave_interval.choice.3 0b2aa747 = A cada 3 meses.
 # English: Twice a year, in the same months as the original game.
 setting.gameplay.autosave_interval.choice.6 da0f90ef = Duas vezes por ano, nos mesmos meses do jogo original.
 # English: Autosave: how often
-setting.gameplay.autosave_interval.name aae21f9e = Salvamento automático: frequência
+setting.gameplay.autosave_interval.name aae21f9e = Frequência do salvamento
 # English: Drag scrolling
 setting.gameplay.drag_scroll.name 0df88a7a = Arrastar para rolar
 # English: Hold the middle mouse button over the city and move the mouse: the city follows it. A click without moving goes back to 100% zoom.
@@ -432,7 +432,7 @@ setting.gameplay.full_speed.choice.original d702ed60 = Tão rápido quanto o com
 # English: Original
 setting.gameplay.full_speed.choice.original.short 88d759ea = Original
 # English: Game speed behavior
-setting.gameplay.full_speed.name b5344cc0 = Comportamento da velocidade máxima
+setting.gameplay.full_speed.name b5344cc0 = Velocidade máxima
 # English: How 100% speed behaves. In the original game, 100% is as fast as your computer can go, which on today's computers is often far faster than 90%. Other speeds are not affected.
 setting.gameplay.full_speed.summary f9063591 = Como funciona a velocidade de 100%. No jogo original, 100% é tão rápido quanto o computador permitir, muitas vezes bem mais rápido que 90% nos computadores atuais. As outras velocidades não são afetadas.
 # English: Steady game speed
@@ -448,7 +448,7 @@ setting.gameplay.message_list_full.choice.remove_oldest 1684fb4b = A mensagem ma
 # English: Remove oldest
 setting.gameplay.message_list_full.choice.remove_oldest.short 4247f264 = Remover mais antiga
 # English: Full message list
-setting.gameplay.message_list_full.name 041084df = Lista de mensagens cheia
+setting.gameplay.message_list_full.name 041084df = Lista cheia
 # English: The game keeps at most 1,000 messages. This sets what happens when the list is full.
 setting.gameplay.message_list_full.summary 5880482d = O jogo mantém no máximo 1.000 mensagens. Define o que acontece quando a lista fica cheia.
 # English: Simulate while scrolling
@@ -578,7 +578,7 @@ setting.ui.info_window.choice.original 3368eeb6 = A janela abre embaixo quando o
 # English: Original
 setting.ui.info_window.choice.original.short 88d759ea = Original
 # English: Building info window
-setting.ui.info_window.name 7d924502 = Janela de informações da construção
+setting.ui.info_window.name 7d924502 = Janela de informações
 # English: Where the window opens when you right-click a building. Applies to the next window you open.
 setting.ui.info_window.summary e2e72a89 = Onde a janela abre ao clicar com o botão direito em uma construção. Aplica-se à próxima janela aberta.
 # English: The game's intro movie plays when the game starts.
@@ -594,7 +594,7 @@ setting.ui.intro_movie.name fc6e59b0 = Vídeo de abertura
 # English: The language Windows uses, if there is a pack for it. Otherwise English.
 setting.ui.language.choice.auto e2d681d4 = O idioma usado pelo Windows, se houver um pacote disponível. Caso contrário, inglês.
 # English: Auto
-setting.ui.language.choice.auto.short 02862497 = Automático
+setting.ui.language.choice.auto.short 02862497 = Auto
 # English: The original English texts.
 setting.ui.language.choice.english 08a1de17 = Os textos originais em inglês.
 # English: English
@@ -614,7 +614,7 @@ setting.ui.minimap_picture_scale.choice.2.short b595b214 = 2x
 # English: 4x
 setting.ui.minimap_picture_scale.choice.4.short ac74f8ab = 4x
 # English: Minimap screenshot: size
-setting.ui.minimap_picture_scale.label 69b933cd = Captura do minimapa: tamanho
+setting.ui.minimap_picture_scale.label 69b933cd = Tamanho da captura do mapa
 # English: How large the saved minimap screenshot is, compared with the minimap in the game: 2x is twice as wide and twice as high. It does not change the minimap beside the city.
 setting.ui.minimap_picture_scale.summary 61fce27c = Tamanho da captura do minimapa em comparação com o minimapa do jogo: 2x significa o dobro da largura e da altura. Não altera o minimapa ao lado da cidade.
 # English: Debug panel
@@ -704,7 +704,7 @@ setting.video.present.summary dd982d52 = Com que frequência a imagem da tela é
 # English: Direct3D 11, or Direct3D 9 if Direct3D 11 cannot start.
 setting.video.renderer.choice.auto b8af38a8 = Direct3D 11 ou, se não iniciar, Direct3D 9.
 # English: Auto
-setting.video.renderer.choice.auto.short 02862497 = Automático
+setting.video.renderer.choice.auto.short 02862497 = Auto
 # English: Direct3D 9
 setting.video.renderer.choice.direct3d.short 5d7ace35 = Direct3D 9
 # English: Direct3D 11

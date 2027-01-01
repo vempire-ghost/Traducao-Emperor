@@ -116,7 +116,7 @@ setting.video.empire_map_background.choice.map 5dcaf22d = O mesmo mapa, desfocad
 # English: Blurred map
 setting.video.empire_map_background.choice.map.short 24cabac7 = Mapa desfocado
 # English: Empire map: background
-setting.video.empire_map_background.name 6d1d0e7b = Mapa do império: plano de fundo
+setting.video.empire_map_background.name 6d1d0e7b = Fundo do mapa do império
 # English: What is around the map.
 setting.video.empire_map_background.summary 8bc73286 = O que aparece ao redor do mapa.
 # English: Empire map: scale
