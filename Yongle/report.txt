@@ -1,0 +1,38 @@
+Yongle 0.4.0: check of languages\pt-BR (Portuguese)
+This file is written while pack.ini has "check = on". Take that line out, and leave the check folder out, before you give the language to others.
+
+Yongle's own texts: 471. In the language: 470. Not used because something is wrong: 1. Not translated: 0. Too wide: 14. Lines that are not in the right form: 2.
+common.txt and game.txt beside this file have every text with its English, to go on with.
+
+Something is wrong: the English is shown (3)
+  common.txt, line 262: this line is not in the form "key fingerprint = translation".
+  common.txt, line 733: this line is not in the form "key fingerprint = translation".
+  common.txt, line 261, options.updates_failed: The values in braces must be the same as in the English ({0}), not none.
+
+Too wide: cut with "..." (14)
+  setting.ui.info_window.name: "Janela de informações da construção" is 239 pixels wide and has 196 (Opções do Yongle: Geral). It is shown as "Janela de informações da c...".
+  setting.ui.minimap_picture_scale.label: "Captura do minimapa: tamanho" is 203 pixels wide and has 196 (Opções do Yongle: Geral). It is shown as "Captura do minimapa: tama...".
+  setting.gameplay.full_speed.name: "Comportamento da velocidade máxima" is 253 pixels wide and has 160 (Opções do Yongle: Velocidade). It is shown as "Comportamento da ve...".
+  setting.gameplay.autosave_interval.name: "Salvamento automático: frequência" is 229 pixels wide and has 196 (Opções do Yongle: Salvamento automático). It is shown as "Salvamento automático: fre...".
+  setting.gameplay.message_list_full.name: "Lista de mensagens cheia" is 165 pixels wide and has 160 (Opções do Yongle: Mensagens). It is shown as "Lista de mensagens ch...".
+  dialog.display.auto, options.auto, setting.ui.language.choice.auto.short, setting.video.renderer.choice.auto.short: "Automático" is 75 pixels wide and has 56 (Opções do Yongle: Tela). It is shown as "Autom...".
+  setting.video.empire_map_background.name: "Mapa do império: plano de fundo" is 222 pixels wide and has 196 (Opções do Yongle: Mapa do império). It is shown as "Mapa do império: plano de...".
+  notice.city_too_large_to_save: "Jogo não salvo: esta cidade é grande demais para o arquivo de salvamento." is 498 pixels wide and has 440 (a message in the city, one line). It is shown as "Jogo não salvo: esta cidade é grande demais para o arquivo de salvamento.".
+  notice.parent_not_read: "Não foi possível ler sua cidade natal. Carregue um salvamento anterior." is 477 pixels wide and has 440 (a message in the city, one line). It is shown as "Não foi possível ler sua cidade natal. Carregue um salvamento anterior.".
+  notice.save_from_newer_version: "Não foi possível abrir: este salvamento é de uma versão mais recente." is 464 pixels wide and has 440 (a message in the city, one line). It is shown as "Não foi possível abrir: este salvamento é de uma versão mais recente.".
+  notice.save_in_use: "Não foi possível abrir: outro programa pode estar usando o arquivo." is 453 pixels wide and has 440 (a message in the city, one line). It is shown as "Não foi possível abrir: outro programa pode estar usando o arquivo.".
+  notice.settings_not_read: "Não foi possível abrir {0}. O jogo está usando as configurações padrão, e as alterações não serão salvas. Reinicie o jogo para tentar novamente." is 144 bytes long and may have 99 (a message in the city, one line). It is shown as "...".
+  notice.settings_not_saved: "Não foi possível salvar suas alterações em {0}. Elas continuarão ativas até você fechar o jogo." is 616 pixels wide and has 440 (a message in the city, one line). It is shown as "Não foi possível salvar suas alterações em {0}. Elas continuarão ativas até você fechar o jogo.".
+  notice.untested_exe: "Versão {0} não testada: {1} foi feito para {2}. Alguns recursos podem não funcionar com um executável modificado." is 113 bytes long and may have 99 (a message in the city, one line). It is shown as "...".
+
+Worth a look (1)
+  common.txt, line 252, options.page.general: it has no fingerprint, so nobody can tell when its English changes. Write c910d474 instead of -.
+
+The game's own text files (7)
+  EmperorText.eng: used.
+  EmperorText.eng: group 9, text 5: "Your Name Here" is a name the game itself looks for. The game uses the English one.
+  EmperorText.eng: group 9, text 7: "Scenario1" is a name the game itself looks for. The game uses the English one.
+  EmperorText.eng: group 9, text 13: "Demo Version" is a name the game itself looks for. The game uses the English one.
+  EmperorText.eng: group 197, text 21: "-DONE-" is a name the game itself looks for. The game uses the English one.
+  EmperorMM.eng: used.
+  Model\EmperorEventmsg.txt: used.

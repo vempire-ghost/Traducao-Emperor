@@ -249,7 +249,7 @@ options.header.scrolling 9b976293 = Rolagem
 # English: Audio
 options.page.audio bc1b8890 = Áudio
 # English: General
-options.page.general - = Algemeen
+options.page.general c910d474 = Geral
 
 # English: Video
 options.page.video d534be82 = Vídeo
@@ -258,8 +258,7 @@ options.restart_tip ada69c62 = A alteração terá efeito após reiniciar o jogo
 # English: Check for updates
 options.updates_button f26f3275 = Verificar atualizações
 # English: Your browser could not be opened. The page is:\n{0}
-options.updates_failed 66a970c4 = Não foi possível abrir o navegador. A página é:
-{0}
+options.updates_failed 66a970c4 = Não foi possível abrir o navegador. A página é:\n{0}
 # English: Opens the page of the latest version in your browser, so you can compare it with your version. {product} itself does not use the internet.
 options.updates_tip 923d8dc6 = Abre no navegador a página da versão mais recente para compará-la com a sua. O {product} não usa a internet.
 # English: About
@@ -729,8 +728,7 @@ setting.video.resolution.summary 72d7888f = Tamanho em que o jogo é desenhado. 
 # English: Display scale
 setting.video.scale.name 87220d74 = Escala de exibição
 # English: How large everything is, menus and loading screens too. A higher value makes everything bigger, but less sharp.\nAuto: the game is drawn 1080 pixels high on a taller screen, never below 1024 x 720.
-setting.video.scale.summary 74bc1dd4 = Tamanho de todos os elementos, inclusive menus e telas de carregamento. Um valor maior aumenta tudo, mas reduz a nitidez.
-Automática: o jogo é desenhado com 1080 pixels de altura em telas mais altas, nunca abaixo de 1024 x 720.
+setting.video.scale.summary 74bc1dd4 = Tamanho de todos os elementos, inclusive menus e telas de carregamento. Um valor maior aumenta tudo, mas reduz a nitidez.\nAutomática: o jogo é desenhado com 1080 pixels de altura em telas mais altas, nunca abaixo de 1024 x 720.
 # English: Smooth, but less sharp.
 setting.video.scaling.choice.linear 3978c09e = Suave, mas menos nítida.
 # English: Linear
