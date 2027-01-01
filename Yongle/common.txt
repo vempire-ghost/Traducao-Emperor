@@ -203,11 +203,11 @@ notice.save_needs_larger_limits 3b039604 = Não foi possível abrir agora: esta 
 # English: Can't open now: please restart the game.
 notice.save_restart d5b619a8 = Não foi possível abrir agora: reinicie o jogo.
 # English: {0} could not be opened. The game is using its default settings, and changes are not saved. Restart the game to try again.
-notice.settings_not_read d594a909 = Não foi possível ler {0}; usando padrões. Reinicie para tentar novamente.
+notice.settings_not_read d594a909 = Não foi possível ler {0}; padrões ativos. Reinicie.
 # English: Your changes could not be saved to {0}. They stay active until you close the game.
 notice.settings_not_saved e40c1ac3 = Alterações em {0} não salvas; valem até fechar o jogo.
 # English: Untested {0}: {1} was made for the {2}. With a patched exe, some features may not work.
-notice.untested_exe 972251a3 = Versão {0} não testada: {1} é para {2}; recursos podem falhar com exe modificado.
+notice.untested_exe 972251a3 = Exe {0} não testado: {1} é para {2}; recursos podem falhar.
 # English: Zoom: {0}%
 notice.zoom b70cd351 = Zoom: {0}%
 # English: Auto
